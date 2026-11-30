@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-25",
+ "generato": "2026-11-30",
  "eta_massima_credibile": 106,
  "persone": [
   {
@@ -2055,8 +2055,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Massa Fermana",
-    "morte": "Massa Fermana"
+    "morte": "Massa Fermana",
+    "nascita": "Massa Fermana"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -6957,8 +6957,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Moglia",
-    "morte": "San Benedetto Po"
+    "morte": "San Benedetto Po",
+    "nascita": "Moglia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -7129,8 +7129,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Latina",
-    "nascita": "Todi"
+    "nascita": "Todi",
+    "morte": "Latina"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -8624,8 +8624,8 @@
    ],
    "luoghi": {
     "morte": "Milano",
-    "sepoltura": "cimitero monumentale di Milano",
-    "nascita": "Cittanova"
+    "nascita": "Cittanova",
+    "sepoltura": "cimitero monumentale di Milano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -11025,8 +11025,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Avezzano",
-    "nascita": "Trasacco"
+    "nascita": "Trasacco",
+    "morte": "Avezzano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -11519,8 +11519,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Strasburgo",
-    "nascita": "Reggio Emilia"
+    "nascita": "Reggio Emilia",
+    "morte": "Strasburgo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -12667,7 +12667,7 @@
    "nome": "Alcide De Gasperi",
    "nascita": "1881-04-03",
    "prec_nascita": "giorno",
-   "morte": "1954-08-19",
+   "morte": "1954-07-19",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Alcide%20De%20Gasperi%202.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Alcide_De_Gasperi",
@@ -12891,8 +12891,8 @@
    ],
    "luoghi": {
     "morte": "Borgo Valsugana",
-    "sepoltura": "Basilica di San Lorenzo fuori le mura",
-    "nascita": "Pieve Tesino"
+    "nascita": "Pieve Tesino",
+    "sepoltura": "Basilica di San Lorenzo fuori le mura"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -19550,8 +19550,8 @@
    ],
    "luoghi": {
     "morte": "Imperia",
-    "sepoltura": "cimitero di Oneglia",
-    "nascita": "Oneglia"
+    "nascita": "Oneglia",
+    "sepoltura": "cimitero di Oneglia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -22725,13 +22725,13 @@
      "a": "2001-05-29"
     },
     {
-     "carica": "Presidente della Commissione d'Indagine Ex Articolo 58 Richiesta dal Deputato Enzo Bianco",
-     "da": "2004-05-26",
+     "carica": "Vicepresidente della Camera",
+     "da": "2001-06-06",
      "a": "2006-04-27"
     },
     {
-     "carica": "Vicepresidente della Camera",
-     "da": "2001-06-06",
+     "carica": "Presidente della Commissione d'Indagine Ex Articolo 58 Richiesta dal Deputato Enzo Bianco",
+     "da": "2004-05-26",
      "a": "2006-04-27"
     },
     {
@@ -24546,8 +24546,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bologna",
-    "nascita": "Cagliari"
+    "nascita": "Cagliari",
+    "morte": "Bologna"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -27413,13 +27413,13 @@
     },
     {
      "carica": "Presidente della XIII Commissione Lavoro",
-     "da": "1974-07-11",
-     "a": "1976-07-04"
+     "da": "1972-07-11",
+     "a": "1974-07-10"
     },
     {
      "carica": "Presidente della XIII Commissione Lavoro",
-     "da": "1972-07-11",
-     "a": "1974-07-10"
+     "da": "1974-07-11",
+     "a": "1976-07-04"
     }
    ],
    "gruppi": [
@@ -28943,9 +28943,9 @@
     ]
    ],
    "luoghi": {
-    "sepoltura": "Cimitero del Piratello",
     "nascita": "Imola",
-    "morte": "Imola"
+    "morte": "Imola",
+    "sepoltura": "Cimitero del Piratello"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -32524,8 +32524,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cocullo",
-    "morte": "Avezzano"
+    "morte": "Avezzano",
+    "nascita": "Cocullo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -43991,8 +43991,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Napoli",
-    "nascita": "Campobasso"
+    "nascita": "Campobasso",
+    "morte": "Napoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -46450,7 +46450,6 @@
    "id_camera": "25090",
    "nascita_camera": "1938-02-28",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "25090",
    "genere": "m",
    "studi": "Laurea in filosofia; funzionario di partito",
@@ -51179,7 +51178,6 @@
    ],
    "chiave_senato": "antonio coppi michele",
    "gruppo_eletto": "Misto",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "200234",
    "genere": "m",
    "elezioni": {
@@ -51814,8 +51812,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Cosenza",
-    "nascita": "Albidona"
+    "nascita": "Albidona",
+    "morte": "Cosenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -75627,8 +75625,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Pistoia",
-    "nascita": "La Spezia"
+    "nascita": "La Spezia",
+    "morte": "Pistoia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -76386,8 +76384,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Acqui Terme"
+    "nascita": "Acqui Terme",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -98289,8 +98287,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Chiaravalle Centrale",
-    "morte": "Lamezia Terme"
+    "morte": "Lamezia Terme",
+    "nascita": "Chiaravalle Centrale"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -98942,8 +98940,8 @@
     "cofirmate": 31
    },
    "luoghi": {
-    "nascita": "Brindisi",
-    "morte": "Lecce"
+    "morte": "Lecce",
+    "nascita": "Brindisi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -99330,8 +99328,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Telese Terme",
-    "nascita": "Circello"
+    "nascita": "Circello",
+    "morte": "Telese Terme"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -100273,8 +100271,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Villa Minozzo",
-    "morte": "Arcispedale S. Maria Nuova (Reggio nell'Emilia)"
+    "morte": "Arcispedale S. Maria Nuova (Reggio nell'Emilia)",
+    "nascita": "Villa Minozzo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -114993,8 +114991,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Pisa",
-    "nascita": "Sant'Angelo in Vado"
+    "nascita": "Sant'Angelo in Vado",
+    "morte": "Pisa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -118246,8 +118244,8 @@
    "nome": "Emidio Casula",
    "nascita": "1939-01-14",
    "prec_nascita": "giorno",
-   "morte": null,
-   "prec_morte": null,
+   "morte": "2026-11-30",
+   "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Emidio%20Casula.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Emidio_Casula",
    "mandati": [
@@ -118263,6 +118261,7 @@
    "nascita_camera": "1939-01-14",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
    "registro_muto": "Camera dei deputati",
+   "fonte_morte": "Wikipedia",
    "anagrafe_camera": "32680",
    "genere": "m",
    "studi": "Laurea in ingegneria",
@@ -118297,7 +118296,7 @@
    "luoghi": {
     "nascita": "Gonnosnò"
    },
-   "stato": "vivente",
+   "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
   },
@@ -120195,8 +120194,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Firenze",
-    "nascita": "Napoli"
+    "nascita": "Napoli",
+    "morte": "Firenze"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -123389,8 +123388,8 @@
    "treccani": "enrico-de-nicola_(Dizionario-Biografico)",
    "luoghi": {
     "nascita": "Napoli",
-    "sepoltura": "cimitero di Poggioreale",
-    "morte": "Torre del Greco"
+    "morte": "Torre del Greco",
+    "sepoltura": "cimitero di Poggioreale"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -123628,7 +123627,6 @@
    "chiave_senato": "enrico falck",
    "dal_senato": true,
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303309",
    "genere": "m",
    "elezioni": {
@@ -124687,9 +124685,9 @@
     ]
    ],
    "luoghi": {
-    "sepoltura": "cimitero di Matelica",
+    "nascita": "Acqualagna",
     "morte": "Bascapè",
-    "nascita": "Acqualagna"
+    "sepoltura": "cimitero di Matelica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -133894,8 +133892,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Pietra Ligure",
-    "nascita": "Tangeri"
+    "nascita": "Tangeri",
+    "morte": "Pietra Ligure"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -138262,8 +138260,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Gela",
-    "nascita": "Filadelfia"
+    "nascita": "Filadelfia",
+    "morte": "Gela"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -138913,8 +138911,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Inveruno",
-    "nascita": "Cuggiono"
+    "nascita": "Cuggiono",
+    "morte": "Inveruno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -139194,6 +139192,43 @@
    "hall_of_fame": false
   },
   {
+   "qid": "Q19838950",
+   "nome": "Felice Platone",
+   "nascita": "1896-01-11",
+   "prec_nascita": "giorno",
+   "morte": "1962-10-08",
+   "prec_morte": "giorno",
+   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Felice%20Platone%201962.jpg",
+   "wikipedia": "https://it.wikipedia.org/wiki/Felice_Platone_(1896)",
+   "mandati": [
+    "Costituente"
+   ],
+   "cariche": [
+    "deputato dell'Assemblea Costituente della Repubblica Italiana"
+   ],
+   "partiti": [],
+   "id_camera": "13740",
+   "nascita_camera": "1896-01-11",
+   "gruppo_eletto": "COMUNISTA",
+   "anagrafe_camera": "13740",
+   "genere": "m",
+   "studi": "Laurea in giurisprudenza; avvocato",
+   "storia_camera": "felice-platone-18960111",
+   "elezioni": {
+    "Costituente": [
+     "C",
+     "Cuneo"
+    ]
+   },
+   "luoghi": {
+    "morte": "Asti",
+    "nascita": "Rignano Flaminio"
+   },
+   "stato": "deceduto",
+   "non_eletto": false,
+   "hall_of_fame": false
+  },
+  {
    "qid": "Q65953043",
    "nome": "Felice Platone",
    "nascita": "1899-02-12",
@@ -139245,43 +139280,6 @@
    "luoghi": {
     "morte": "Asti",
     "nascita": "Azzano d'Asti"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q19838950",
-   "nome": "Felice Platone",
-   "nascita": "1896-01-11",
-   "prec_nascita": "giorno",
-   "morte": "1962-10-08",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Felice%20Platone%201962.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Felice_Platone_(1896)",
-   "mandati": [
-    "Costituente"
-   ],
-   "cariche": [
-    "deputato dell'Assemblea Costituente della Repubblica Italiana"
-   ],
-   "partiti": [],
-   "id_camera": "13740",
-   "nascita_camera": "1896-01-11",
-   "gruppo_eletto": "COMUNISTA",
-   "anagrafe_camera": "13740",
-   "genere": "m",
-   "studi": "Laurea in giurisprudenza; avvocato",
-   "storia_camera": "felice-platone-18960111",
-   "elezioni": {
-    "Costituente": [
-     "C",
-     "Cuneo"
-    ]
-   },
-   "luoghi": {
-    "morte": "Asti",
-    "nascita": "Rignano Flaminio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -140515,8 +140513,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Torremaggiore",
-    "nascita": "San Severo"
+    "nascita": "San Severo",
+    "morte": "Torremaggiore"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -143528,8 +143526,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Fratello",
-    "morte": "Acquedolci"
+    "morte": "Acquedolci",
+    "nascita": "San Fratello"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -144633,13 +144631,13 @@
    },
    "incarichi_parlamento": [
     {
-     "carica": "Presidente della V Commissione Difesa",
-     "da": "1957-07-01",
+     "carica": "Presidente della Commissione Parlamentare per la Vigilanza sulle Radiodiffusioni",
+     "da": "1956-07-06",
      "a": "1958-06-11"
     },
     {
-     "carica": "Presidente della Commissione Parlamentare per la Vigilanza sulle Radiodiffusioni",
-     "da": "1956-07-06",
+     "carica": "Presidente della V Commissione Difesa",
+     "da": "1957-07-01",
      "a": "1958-06-11"
     }
    ],
@@ -145412,8 +145410,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Terni",
-    "nascita": "Montefranco"
+    "nascita": "Montefranco",
+    "morte": "Terni"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -149029,8 +149027,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Amalfi",
-    "nascita": "Maiori"
+    "nascita": "Maiori",
+    "morte": "Amalfi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -155999,8 +155997,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Santa Maria Capua Vetere",
-    "nascita": "Maddaloni"
+    "nascita": "Maddaloni",
+    "morte": "Santa Maria Capua Vetere"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -157658,8 +157656,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Tollegno",
-    "morte": "Grugliasco"
+    "morte": "Grugliasco",
+    "nascita": "Tollegno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -159217,8 +159215,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Trieste",
-    "morte": "Torino"
+    "morte": "Torino",
+    "nascita": "Trieste"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -160114,8 +160112,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Reggio Calabria",
-    "morte": "Pavia"
+    "morte": "Pavia",
+    "nascita": "Reggio Calabria"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -161498,8 +161496,8 @@
    "treccani": "francesco-saverio-nitti_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Melfi"
+    "nascita": "Melfi",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -165945,8 +165943,8 @@
     "cofirmate": 24
    },
    "luoghi": {
-    "nascita": "Foggia",
-    "morte": "Chieti"
+    "morte": "Chieti",
+    "nascita": "Foggia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -168009,8 +168007,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Arona",
-    "nascita": "Gattico"
+    "nascita": "Gattico",
+    "morte": "Arona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -175924,8 +175922,8 @@
    ],
    "luoghi": {
     "morte": "Milano",
-    "nascita": "Pontedera",
-    "sepoltura": "cimitero monumentale di Milano"
+    "sepoltura": "cimitero monumentale di Milano",
+    "nascita": "Pontedera"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -176812,8 +176810,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Matelica",
-    "morte": "Follonica"
+    "morte": "Follonica",
+    "nascita": "Matelica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -179361,8 +179359,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Montesilvano",
-    "nascita": "Altamura"
+    "nascita": "Altamura",
+    "morte": "Montesilvano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -179498,8 +179496,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "San Michele Mondovì",
-    "nascita": "Ceva"
+    "nascita": "Ceva",
+    "morte": "San Michele Mondovì"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -180660,8 +180658,8 @@
    ],
    "treccani": "giacomo-ferrari_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Corniglio",
-    "nascita": "Langhirano"
+    "nascita": "Langhirano",
+    "morte": "Corniglio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -192496,8 +192494,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Rodigo",
-    "nascita": "Sermide"
+    "nascita": "Sermide",
+    "morte": "Rodigo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -193719,8 +193717,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Salsomaggiore Terme"
+    "nascita": "Salsomaggiore Terme",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -195409,8 +195407,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Perugia",
-    "nascita": "Fabro"
+    "nascita": "Fabro",
+    "morte": "Perugia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -201362,8 +201360,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Gennaro Vesuviano",
-    "morte": "Ottaviano"
+    "morte": "Ottaviano",
+    "nascita": "San Gennaro Vesuviano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -202783,8 +202781,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Montecchio Maggiore",
-    "morte": "Mirano"
+    "morte": "Mirano",
+    "nascita": "Montecchio Maggiore"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -202943,8 +202941,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Olzai",
-    "morte": "Bosa"
+    "morte": "Bosa",
+    "nascita": "Olzai"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -204103,7 +204101,7 @@
    "nome": "Giovanni Bellinzona",
    "nascita": "1928-08-09",
    "prec_nascita": "giorno",
-   "morte": "2005-09-13",
+   "morte": "2005-09-01",
    "prec_morte": "giorno",
    "foto": null,
    "wikipedia": null,
@@ -209921,8 +209919,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Roccavione",
-    "morte": "Dronero"
+    "morte": "Dronero",
+    "nascita": "Roccavione"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -215531,8 +215529,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lonato del Garda",
-    "nascita": "Calvisano"
+    "nascita": "Calvisano",
+    "morte": "Lonato del Garda"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -220766,8 +220764,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Benedetto del Tronto",
-    "morte": "Ascoli Piceno"
+    "morte": "Ascoli Piceno",
+    "nascita": "San Benedetto del Tronto"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -226887,8 +226885,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Piacenza",
-    "nascita": "Gragnano Trebbiense"
+    "nascita": "Gragnano Trebbiense",
+    "morte": "Piacenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -227143,7 +227141,6 @@
    ],
    "chiave_senato": "asquini giuseppe",
    "gruppo_eletto": "US",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300776",
    "genere": "m",
    "elezioni": {
@@ -230748,8 +230745,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Viterbo",
-    "nascita": "Siracusa"
+    "nascita": "Siracusa",
+    "morte": "Viterbo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -232112,8 +232109,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Voghera",
-    "morte": "Sesto San Giovanni"
+    "morte": "Sesto San Giovanni",
+    "nascita": "Voghera"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -235781,8 +235778,8 @@
    },
    "scheda_senato": "4:9653",
    "luoghi": {
-    "nascita": "Locri",
-    "morte": "Tiriolo"
+    "morte": "Tiriolo",
+    "nascita": "Locri"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -236943,8 +236940,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Santa Maria Capua Vetere",
-    "nascita": "Formicola"
+    "nascita": "Formicola",
+    "morte": "Santa Maria Capua Vetere"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -239582,8 +239579,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Modica",
-    "nascita": "Ragusa"
+    "nascita": "Ragusa",
+    "morte": "Modica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -239931,8 +239928,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lamezia Terme",
-    "nascita": "Sambiase"
+    "nascita": "Sambiase",
+    "morte": "Lamezia Terme"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -246560,8 +246557,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Foligno",
-    "nascita": "Spello"
+    "nascita": "Spello",
+    "morte": "Foligno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -251147,8 +251144,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Vicenza",
-    "nascita": "Vicenza"
+    "nascita": "Vicenza",
+    "morte": "Vicenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -252337,8 +252334,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Trieste",
-    "morte": "Como"
+    "morte": "Como",
+    "nascita": "Trieste"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -253568,8 +253565,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Ascoli Piceno",
-    "nascita": "Fermo"
+    "nascita": "Fermo",
+    "morte": "Ascoli Piceno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -254997,8 +254994,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Lucito",
-    "morte": "Termoli"
+    "morte": "Termoli",
+    "nascita": "Lucito"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -255912,8 +255909,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Monteu Roero",
-    "morte": "Chieri"
+    "morte": "Chieri",
+    "nascita": "Monteu Roero"
    },
    "cariche_datate": [
     {
@@ -259748,8 +259745,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Napoli",
-    "nascita": "Napoli"
+    "nascita": "Napoli",
+    "morte": "Napoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -260000,8 +259997,8 @@
     "cofirmate": 18
    },
    "luoghi": {
-    "nascita": "Covelano",
-    "morte": "Silandro"
+    "morte": "Silandro",
+    "nascita": "Covelano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -260178,8 +260175,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Mongiuffi Melia",
-    "morte": "Taormina"
+    "morte": "Taormina",
+    "nascita": "Mongiuffi Melia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -260410,8 +260407,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Rio di Pusteria",
-    "nascita": "Santa Valburga"
+    "nascita": "Santa Valburga",
+    "morte": "Rio di Pusteria"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -263866,8 +263863,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Oberhausen",
-    "morte": "Brescia"
+    "morte": "Brescia",
+    "nascita": "Oberhausen"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -271247,8 +271244,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Villorba",
-    "nascita": "Povegliano"
+    "nascita": "Povegliano",
+    "morte": "Villorba"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -272359,8 +272356,8 @@
    ],
    "treccani": "livio-paladin_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Padova",
-    "nascita": "Trieste"
+    "nascita": "Trieste",
+    "morte": "Padova"
    },
    "stato": "deceduto",
    "non_eletto": true,
@@ -277923,8 +277920,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Collegno",
-    "nascita": "Asti"
+    "nascita": "Asti",
+    "morte": "Collegno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -278747,14 +278744,14 @@
      "a": "1994-03-23"
     },
     {
-     "carica": "Presidente della Camera",
-     "da": "1996-05-15",
-     "a": "2001-05-29"
-    },
-    {
      "carica": "Vicepresidente della Camera",
      "da": "1994-04-21",
      "a": "1996-05-08"
+    },
+    {
+     "carica": "Presidente della Camera",
+     "da": "1996-05-15",
+     "a": "2001-05-29"
     },
     {
      "carica": "Presidente della I Commissione Affari Costituzionali",
@@ -280288,8 +280285,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Sora",
-    "morte": "Velletri"
+    "morte": "Velletri",
+    "nascita": "Sora"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -280471,8 +280468,8 @@
    "treccani": "ludovico-d-aragona_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero monumentale di Milano",
-    "nascita": "Cernusco sul Naviglio"
+    "nascita": "Cernusco sul Naviglio",
+    "sepoltura": "cimitero monumentale di Milano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -283293,8 +283290,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Acqui Terme",
-    "nascita": "San Salvatore Monferrato"
+    "nascita": "San Salvatore Monferrato",
+    "morte": "Acqui Terme"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -284744,8 +284741,8 @@
     ]
    },
    "luoghi": {
-    "morte": "San Pietro in Casale",
-    "nascita": "Arcade"
+    "nascita": "Arcade",
+    "morte": "San Pietro in Casale"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -285996,8 +285993,8 @@
    "treccani": "luigi-einaudi_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "Dogliani",
-    "nascita": "Carrù"
+    "nascita": "Carrù",
+    "sepoltura": "Dogliani"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -286421,8 +286418,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Cosenza",
-    "nascita": "Cosenza"
+    "nascita": "Cosenza",
+    "morte": "Cosenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -288702,8 +288699,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Fubine Monferrato"
+    "nascita": "Fubine Monferrato",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -290919,8 +290916,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Pietro Apostolo",
-    "morte": "San Pietro Apostolo"
+    "morte": "San Pietro Apostolo",
+    "nascita": "San Pietro Apostolo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -294774,8 +294771,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Caraglio",
-    "nascita": "Saluzzo"
+    "nascita": "Saluzzo",
+    "morte": "Caraglio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -295254,8 +295251,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Genova",
-    "morte": "Padova"
+    "morte": "Padova",
+    "nascita": "Genova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -300281,8 +300278,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Perugia",
-    "nascita": "Catanzaro"
+    "nascita": "Catanzaro",
+    "morte": "Perugia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -304263,8 +304260,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Roccastrada",
-    "morte": "Grosseto"
+    "morte": "Grosseto",
+    "nascita": "Roccastrada"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -307375,8 +307372,8 @@
    ],
    "treccani": "mario-fabiani_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Firenze",
     "nascita": "Empoli",
+    "morte": "Firenze",
     "sepoltura": "cimitero di Trespiano"
    },
    "stato": "deceduto",
@@ -308166,8 +308163,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lecce",
-    "nascita": "Gallipoli"
+    "nascita": "Gallipoli",
+    "morte": "Lecce"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -312260,8 +312257,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Noale",
-    "morte": "Mirano"
+    "morte": "Mirano",
+    "nascita": "Noale"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -312587,8 +312584,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Lucca",
-    "morte": "Prato"
+    "morte": "Prato",
+    "nascita": "Lucca"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -326791,8 +326788,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Frigento",
-    "morte": "Frigento"
+    "morte": "Frigento",
+    "nascita": "Frigento"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -327510,8 +327507,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Gorizia",
-    "nascita": "San Pietro"
+    "nascita": "San Pietro",
+    "morte": "Gorizia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -330700,7 +330697,6 @@
    "id_camera": "16860",
    "nascita_camera": "1930-08-11",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "16860",
    "genere": "m",
    "studi": "Licenza media superiore; dirigente d'azienda",
@@ -330777,8 +330773,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Trezzano sul Naviglio",
-    "nascita": "Badia Polesine"
+    "nascita": "Badia Polesine",
+    "morte": "Trezzano sul Naviglio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -337443,8 +337439,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Ussita",
-    "morte": "San Severino Marche"
+    "morte": "San Severino Marche",
+    "nascita": "Ussita"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -339285,8 +339281,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Reggio Emilia"
+    "nascita": "Reggio Emilia",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -340751,8 +340747,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Verolanuova",
-    "morte": "Verolanuova"
+    "morte": "Verolanuova",
+    "nascita": "Verolanuova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -341866,7 +341862,7 @@
   {
    "qid": "Q50772684",
    "nome": "Oliviero Zuccarini",
-   "nascita": "1883-08-23",
+   "nascita": "1883-08-24",
    "prec_nascita": "giorno",
    "morte": "1971-04-19",
    "prec_morte": "giorno",
@@ -342246,8 +342242,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Vallerano",
-    "morte": "Vetralla"
+    "morte": "Vetralla",
+    "nascita": "Vallerano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -345405,8 +345401,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Catania",
-    "nascita": "Firenze"
+    "nascita": "Firenze",
+    "morte": "Catania"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -346367,7 +346363,7 @@
    "nome": "Palmiro Togliatti",
    "nascita": "1893-03-26",
    "prec_nascita": "giorno",
-   "morte": "1964-08-21",
+   "morte": "1964-07-21",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Palmiro-Togliatti-00504708.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Palmiro_Togliatti",
@@ -347742,8 +347738,8 @@
    ],
    "treccani": "paolo-barile_(Dizionario-Biografico)",
    "luoghi": {
-    "nascita": "Bologna",
-    "morte": "Firenze"
+    "morte": "Firenze",
+    "nascita": "Bologna"
    },
    "stato": "deceduto",
    "non_eletto": true,
@@ -353195,8 +353191,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Ancona",
-    "nascita": "Urbino"
+    "nascita": "Urbino",
+    "morte": "Ancona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -359062,8 +359058,8 @@
    "partiti": [],
    "treccani": "pietro-bottoni_(Dizionario-Biografico)",
    "luoghi": {
-    "nascita": "Milano",
-    "morte": "Milano"
+    "morte": "Milano",
+    "nascita": "Milano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -362872,13 +362868,8 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1951-07-10",
-     "a": "1952-06-30"
-    },
-    {
-     "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1950-01-27",
-     "a": "1950-06-30"
+     "da": "1952-07-01",
+     "a": "1953-06-24"
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
@@ -362887,8 +362878,13 @@
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1952-07-01",
-     "a": "1953-06-24"
+     "da": "1951-07-10",
+     "a": "1952-06-30"
+    },
+    {
+     "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
+     "da": "1950-01-27",
+     "a": "1950-06-30"
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
@@ -363039,8 +363035,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Biella",
-    "nascita": "Cigliano"
+    "nascita": "Cigliano",
+    "morte": "Biella"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -365419,8 +365415,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Sassari",
-    "nascita": "Tempio Pausania"
+    "nascita": "Tempio Pausania",
+    "morte": "Sassari"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -367959,8 +367955,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Massarosa",
-    "nascita": "Portoferraio"
+    "nascita": "Portoferraio",
+    "morte": "Massarosa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -369575,8 +369571,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Crespadoro",
-    "morte": "Bassano del Grappa"
+    "morte": "Bassano del Grappa",
+    "nascita": "Crespadoro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -369710,13 +369706,13 @@
    },
    "incarichi_parlamento": [
     {
-     "carica": "Vicepresidente della Camera",
-     "da": "2001-06-06",
+     "carica": "Presidente della Commissione Giudicatrice delle Verifiche di Professionalita'",
+     "da": "2001-08-03",
      "a": "2006-04-27"
     },
     {
-     "carica": "Presidente della Commissione Giudicatrice delle Verifiche di Professionalita'",
-     "da": "2001-08-03",
+     "carica": "Vicepresidente della Camera",
+     "da": "2001-06-06",
      "a": "2006-04-27"
     }
    ],
@@ -371029,13 +371025,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente della IV Commissione Difesa",
-     "da": "1991-10-16",
-     "a": "1992-04-22"
+     "da": "1991-01-16",
+     "a": "1991-10-15"
     },
     {
      "carica": "Presidente della IV Commissione Difesa",
-     "da": "1991-01-16",
-     "a": "1991-10-15"
+     "da": "1991-10-16",
+     "a": "1992-04-22"
     },
     {
      "carica": "Presidente del Gruppo Federalisti e Liberaldemocratici",
@@ -375869,8 +375865,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Napoli",
-    "nascita": "Napoli"
+    "nascita": "Napoli",
+    "morte": "Napoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -378886,8 +378882,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Resana",
-    "nascita": "Montecchio Maggiore"
+    "nascita": "Montecchio Maggiore",
+    "morte": "Resana"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -388321,8 +388317,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lozza",
-    "nascita": "Varese"
+    "nascita": "Varese",
+    "morte": "Lozza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -388630,8 +388626,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Ferrara",
-    "morte": "Latina"
+    "morte": "Latina",
+    "nascita": "Ferrara"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -391176,8 +391172,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Fabriano",
-    "morte": "Macerata"
+    "morte": "Macerata",
+    "nascita": "Fabriano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -391508,14 +391504,14 @@
      "a": "1981-07-14"
     },
     {
-     "carica": "Presidente della I Commissione Affari Costituzionali - Organizzazione dello Stato - Regioni - Disciplina Generale del Rapporto del Pubblico Impiego",
-     "da": "1981-07-15",
-     "a": "1983-07-11"
-    },
-    {
      "carica": "Presidente della IV Commissione Giustizia",
      "da": "1985-09-25",
      "a": "1987-07-01"
+    },
+    {
+     "carica": "Presidente della I Commissione Affari Costituzionali - Organizzazione dello Stato - Regioni - Disciplina Generale del Rapporto del Pubblico Impiego",
+     "da": "1981-07-15",
+     "a": "1983-07-11"
     },
     {
      "carica": "Presidente della IV Commissione Giustizia",
@@ -391808,8 +391804,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Como",
-    "morte": "Torino"
+    "morte": "Torino",
+    "nascita": "Como"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -394732,8 +394728,8 @@
    ],
    "treccani": "ruggero-grieco_(Dizionario-Biografico)",
    "luoghi": {
-    "nascita": "Foggia",
     "sepoltura": "cimitero del Verano",
+    "nascita": "Foggia",
     "morte": "Massa Lombarda"
    },
    "stato": "deceduto",
@@ -404756,7 +404752,6 @@
    ],
    "chiave_senato": "fontanari sergio",
    "gruppo_eletto": "Misto",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301127",
    "genere": "m",
    "elezioni": {
@@ -411675,8 +411670,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Sant'Agata di Puglia",
-    "morte": "Francavilla al Mare"
+    "morte": "Francavilla al Mare",
+    "nascita": "Sant'Agata di Puglia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -416841,9 +416836,9 @@
     ]
    ],
    "luoghi": {
-    "sepoltura": "Caserta",
     "nascita": "Napoli",
-    "morte": "Napoli"
+    "morte": "Napoli",
+    "sepoltura": "Caserta"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -419070,8 +419065,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Roma",
-    "nascita": "Roma"
+    "nascita": "Roma",
+    "morte": "Roma"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -423051,8 +423046,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Massa Lubrense",
-    "nascita": "Grumo Nevano"
+    "nascita": "Grumo Nevano",
+    "morte": "Massa Lubrense"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -425353,8 +425348,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Paola",
-    "nascita": "Luzzi"
+    "nascita": "Luzzi",
+    "morte": "Paola"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -426743,8 +426738,8 @@
    ],
    "luoghi": {
     "morte": "Genova",
-    "sepoltura": "cimitero monumentale di Staglieno",
-    "nascita": "Cortona"
+    "nascita": "Cortona",
+    "sepoltura": "cimitero monumentale di Staglieno"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -428760,7 +428755,6 @@
    "id_camera": "22790",
    "nascita_camera": "1938-05-10",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "22790",
    "genere": "m",
    "studi": "Laurea in giurisprudenza",
