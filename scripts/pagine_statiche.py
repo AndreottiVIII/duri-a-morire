@@ -32,7 +32,7 @@ import urllib.parse
 INDIRIZZO = 'https://primarepubblica.net'
 SITO = 'Prima Repubblica Tracker'
 PESO_MASSIMO_PROGRAMMA = 2000000
-SECONDA = 'https://secondarepubblica.it'
+SECONDA = 'https://secondarepubblica.net'
 SCHEDE_SECONDA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data',
                               'seconda_repubblica.json')
 

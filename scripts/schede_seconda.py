@@ -20,7 +20,7 @@ import urllib.parse
 QUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEMELLO = os.path.join(QUI, '..', 'seconda-repubblica-tracker')
 USCITA = os.path.join(QUI, 'data', 'seconda_repubblica.json')
-SITO = 'https://secondarepubblica.it'
+SITO = 'https://secondarepubblica.net'
 
 
 def main():
