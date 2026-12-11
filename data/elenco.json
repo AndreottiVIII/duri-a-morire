@@ -1,5 +1,5 @@
 {
- "generato": "2026-11-30",
+ "generato": "2026-12-11",
  "eta_massima_credibile": 106,
  "persone": [
   {
@@ -1908,6 +1908,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Torino"
    },
    "stato": "deceduto",
@@ -2055,54 +2056,10 @@
     ]
    ],
    "luoghi": {
-    "morte": "Massa Fermana",
-    "nascita": "Massa Fermana"
+    "nascita": "Massa Fermana",
+    "morte": "Massa Fermana"
    },
    "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S921",
-   "nome": "Ada Valeria Fabj",
-   "nascita": "1927-08-22",
-   "prec_nascita": "giorno",
-   "morte": null,
-   "prec_morte": null,
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "XI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "ada fabj valeria",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "f",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Bologna"
-   },
-   "gruppo_eletto": "PDS",
-   "registro_muto": "Senato",
-   "elezioni": {
-    "XI": [
-     "S",
-     "Emilia Romagna"
-    ]
-   },
-   "scheda_senato": "11:921",
-   "gruppi": [
-    [
-     "XI",
-     "S",
-     "PDS",
-     "1992-04-27",
-     "1994-04-14"
-    ]
-   ],
-   "stato": "vivente",
    "non_eletto": false,
    "hall_of_fame": false
   },
@@ -2829,8 +2786,8 @@
   {
    "qid": "Q94438084",
    "nome": "Adelmo Riccardi",
-   "nascita": "1924-11",
-   "prec_nascita": "mese",
+   "nascita": "1924-11-01",
+   "prec_nascita": "giorno",
    "morte": "2000-01-10",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Adelmo%20Riccardi.jpg",
@@ -3173,6 +3130,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Viterbo"
    },
    "cariche_datate": [
@@ -3535,7 +3493,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "adolfo sarti",
    "id_camera": "19920",
    "nascita_camera": "1928-06-19",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -5377,7 +5334,6 @@
    "id_camera": "10390",
    "nascita_camera": "1918-04-09",
    "gruppo_eletto": "COMUNISTA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "10390",
    "genere": "m",
    "studi": "Laurea in lettere; giornalista",
@@ -5943,7 +5899,7 @@
    "nome": "Agostino Bronzi",
    "nascita": "1891-09-16",
    "prec_nascita": "giorno",
-   "morte": "1972-01-16",
+   "morte": "1972-02-27",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Agostino%20Bronzi.png",
    "wikipedia": "https://it.wikipedia.org/wiki/Agostino_Bronzi",
@@ -5958,7 +5914,6 @@
    ],
    "chiave_senato": "agostino bronzi",
    "gruppo_eletto": "PSI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303946",
    "genere": "m",
    "elezioni": {
@@ -6983,7 +6938,6 @@
    "id_camera": "14560",
    "nascita_camera": "1920-08-06",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "14560",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; dirigente d'azienda",
@@ -7129,8 +7083,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Todi",
-    "morte": "Latina"
+    "morte": "Latina",
+    "nascita": "Todi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -8450,7 +8404,6 @@
    ],
    "chiave_senato": "alberto canaletti gaudenti",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303293",
    "genere": "m",
    "elezioni": {
@@ -11519,8 +11472,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Reggio Emilia",
-    "morte": "Strasburgo"
+    "morte": "Strasburgo",
+    "nascita": "Reggio Emilia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -12103,7 +12056,7 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Duino-Aurisina"
+    "nascita": "Visogliano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -12518,7 +12471,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Massa"
+    "nascita": "Massa",
+    "morte": "Massa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -12890,9 +12844,9 @@
     ]
    ],
    "luoghi": {
-    "morte": "Borgo Valsugana",
+    "sepoltura": "Basilica di San Lorenzo fuori le mura",
     "nascita": "Pieve Tesino",
-    "sepoltura": "Basilica di San Lorenzo fuori le mura"
+    "morte": "Borgo Valsugana"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -16509,8 +16463,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Bertinoro",
-    "morte": "Premilcuore"
+    "morte": "Premilcuore",
+    "nascita": "Bertinoro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -19081,51 +19035,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S1334",
-   "nome": "Alessandro Lippi",
-   "nascita": "1943-01-16",
-   "prec_nascita": "giorno",
-   "morte": null,
-   "prec_morte": null,
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "alessandro lippi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato, dirigente della regione toscana",
-   "luoghi": {
-    "nascita": "Viareggio"
-   },
-   "gruppo_eletto": "PCI",
-   "registro_muto": "Senato",
-   "anagrafe_camera": "301262",
-   "elezioni": {
-    "IX": [
-     "S",
-     "Toscana"
-    ]
-   },
-   "scheda_senato": "9:1334",
-   "gruppi": [
-    [
-     "IX",
-     "S",
-     "PCI",
-     "1986-07-01",
-     "1987-07-01"
-    ]
-   ],
-   "stato": "vivente",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q19545423",
    "nome": "Alessandro Menchinelli",
    "nascita": "1924-07-03",
@@ -20458,7 +20367,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "alessio pasquini",
    "id_camera": "21700",
    "nascita_camera": "1930-02-21",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
@@ -21010,7 +20918,6 @@
    "id_camera": "14480",
    "nascita_camera": "1926-06-25",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "14480",
    "genere": "m",
    "studi": "Laurea in medicina e chirurgia; medico chirurgo",
@@ -22725,13 +22632,13 @@
      "a": "2001-05-29"
     },
     {
-     "carica": "Vicepresidente della Camera",
-     "da": "2001-06-06",
+     "carica": "Presidente della Commissione d'Indagine Ex Articolo 58 Richiesta dal Deputato Enzo Bianco",
+     "da": "2004-05-26",
      "a": "2006-04-27"
     },
     {
-     "carica": "Presidente della Commissione d'Indagine Ex Articolo 58 Richiesta dal Deputato Enzo Bianco",
-     "da": "2004-05-26",
+     "carica": "Vicepresidente della Camera",
+     "da": "2001-06-06",
      "a": "2006-04-27"
     },
     {
@@ -24193,6 +24100,7 @@
    ],
    "chiave_senato": "alfredo mantica",
    "gruppo_eletto": "MSI - DN",
+   "registro_muto": "Senato",
    "elezioni": {
     "X": [
      "S",
@@ -25245,8 +25153,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Capalbio",
-    "nascita": "Cecina"
+    "nascita": "Cecina",
+    "morte": "Capalbio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -25937,51 +25845,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S7228",
-   "nome": "Amedeo Murgia",
-   "nascita": "1907-03-11",
-   "prec_nascita": "giorno",
-   "morte": "1975-01-02",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "amedeo murgia",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Funzionario di ruolo",
-   "luoghi": {
-    "nascita": "Ballao"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "304490",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Lazio"
-    ]
-   },
-   "scheda_senato": "4:7228",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "DC",
-     "1966-11-16",
-     "1968-06-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q19799855",
    "nome": "Amedeo Rubeo",
    "nascita": "1909-11-27",
@@ -26298,7 +26161,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cesena"
+    "nascita": "Cesena",
+    "morte": "Ponte San Nicolò"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -26940,13 +26804,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente del Senato",
-     "da": "1976-07-05",
-     "a": "1979-06-19"
+     "da": "1972-05-25",
+     "a": "1973-06-26"
     },
     {
      "carica": "Presidente del Senato",
-     "da": "1972-05-25",
-     "a": "1973-06-26"
+     "da": "1968-06-05",
+     "a": "1972-05-24"
     },
     {
      "carica": "Presidente del Senato",
@@ -26955,13 +26819,13 @@
     },
     {
      "carica": "Presidente del Senato",
-     "da": "1979-06-20",
-     "a": "1982-11-30"
+     "da": "1976-07-05",
+     "a": "1979-06-19"
     },
     {
      "carica": "Presidente del Senato",
-     "da": "1968-06-05",
-     "a": "1972-05-24"
+     "da": "1979-06-20",
+     "a": "1982-11-30"
     },
     {
      "carica": "Presidente della 3ª Commissione Permanente (Affari Esteri, Emigrazione)",
@@ -27413,13 +27277,13 @@
     },
     {
      "carica": "Presidente della XIII Commissione Lavoro",
-     "da": "1972-07-11",
-     "a": "1974-07-10"
+     "da": "1974-07-11",
+     "a": "1976-07-04"
     },
     {
      "carica": "Presidente della XIII Commissione Lavoro",
-     "da": "1974-07-11",
-     "a": "1976-07-04"
+     "da": "1972-07-11",
+     "a": "1974-07-10"
     }
    ],
    "gruppi": [
@@ -28365,7 +28229,6 @@
    ],
    "chiave_senato": "andrea filippa",
    "gruppo_eletto": "PSIUP",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "304112",
    "genere": "m",
    "elezioni": {
@@ -29439,7 +29302,7 @@
    ],
    "luoghi": {
     "morte": "Firenze",
-    "nascita": "Bagnone"
+    "nascita": "Treschietto"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -29611,7 +29474,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "anelito barontini",
    "id_camera": "17840",
    "nascita_camera": "1912-04-21",
    "gruppo_eletto": "COMUNISTA",
@@ -32797,54 +32659,9 @@
     ]
    ],
    "luoghi": {
-    "morte": "Borgo Valsugana",
-    "nascita": "Fiera di Primiero"
+    "nascita": "Fiera di Primiero",
+    "morte": "Borgo Valsugana"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9656",
-   "nome": "Angelo Giorgetti",
-   "nascita": "1894-04-01",
-   "prec_nascita": "giorno",
-   "morte": "1971-07-29",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "angelo giorgetti",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Industriale",
-   "luoghi": {
-    "nascita": "Viareggio"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PSI-PSDI unificati",
-   "anagrafe_camera": "304488",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Toscana"
-    ]
-   },
-   "scheda_senato": "4:9656",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PSI-PSDI UNIFICATI",
-     "1966-11-24",
-     "1968-06-04"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -34124,7 +33941,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Paese"
+    "nascita": "Postioma",
+    "morte": "Postioma"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -38696,8 +38514,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Leonforte",
-    "nascita": "Nissoria"
+    "nascita": "Nissoria",
+    "morte": "Leonforte"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -40018,8 +39836,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Partinico",
-    "nascita": "Carini"
+    "nascita": "Carini",
+    "morte": "Partinico"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -41165,7 +40983,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "antonino senese",
    "id_camera": "20040",
    "nascita_camera": "1930-02-01",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -42596,8 +42413,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Poggio Renatico",
-    "sepoltura": "cimitero monumentale di Perugia"
+    "sepoltura": "cimitero monumentale di Perugia",
+    "nascita": "Poggio Renatico"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -42651,6 +42468,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Rossano"
    },
    "stato": "deceduto",
@@ -42838,7 +42656,7 @@
    "morte": "2022-10-29",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Berti.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Antonio_Berti_(politico)",
+   "wikipedia": "https://it.wikipedia.org/wiki/Antonio_Berti_(politico_1922)",
    "mandati": [
     "VII",
     "VIII"
@@ -43991,8 +43809,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Campobasso",
-    "morte": "Napoli"
+    "morte": "Napoli",
+    "nascita": "Campobasso"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -45069,51 +44887,6 @@
     "morte": "Mantova",
     "nascita": "Savelli"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6636",
-   "nome": "Antonio Cassese",
-   "nascita": "1919-10-21",
-   "prec_nascita": "giorno",
-   "morte": "1992-09-20",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "antonio cassese",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Medico chirurgo specialista in odontoiatria e protesi dentaria",
-   "luoghi": {
-    "nascita": "Eboli"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "303952",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Campania"
-    ]
-   },
-   "scheda_senato": "4:6636",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PCI",
-     "1963-05-16",
-     "1968-06-04"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -46472,6 +46245,10 @@
    "proposte": {
     "primo": 1,
     "cofirmate": 16
+   },
+   "luoghi": {
+    "nascita": "Potenza",
+    "morte": "Potenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -49230,13 +49007,13 @@
     },
     {
      "carica": "Questore del Senato",
-     "da": "1958-06-12",
-     "a": "1963-05-15"
+     "da": "1955-07-22",
+     "a": "1958-06-11"
     },
     {
      "carica": "Questore del Senato",
-     "da": "1955-07-22",
-     "a": "1958-06-11"
+     "da": "1958-06-12",
+     "a": "1963-05-15"
     }
    ],
    "elezioni": {
@@ -50052,8 +49829,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Polla",
-    "nascita": "Teggiano"
+    "nascita": "Teggiano",
+    "morte": "Polla"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -51812,8 +51589,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Albidona",
-    "morte": "Cosenza"
+    "morte": "Cosenza",
+    "nascita": "Albidona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -55054,7 +54831,6 @@
     "deputato della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "antonio ventre",
    "id_camera": "22160",
    "nascita_camera": "1931-07-09",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -55770,7 +55546,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "arcangelo lobianco",
    "id_camera": "3430",
    "nascita_camera": "1929-09-09",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -60994,8 +60769,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Massa",
-    "sepoltura": "cimitero del Verano"
+    "sepoltura": "cimitero del Verano",
+    "nascita": "Massa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -61523,7 +61298,7 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Lamezia Terme"
+    "nascita": "Nicastro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -63893,8 +63668,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Auronzo di Cadore",
-    "nascita": "Vallada Agordina"
+    "nascita": "Vallada Agordina",
+    "morte": "Auronzo di Cadore"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -65182,7 +64957,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Treviglio"
+    "nascita": "Treviglio",
+    "morte": "Treviglio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -65546,8 +65322,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Piovene Rocchette",
-    "morte": "Peschiera del Garda"
+    "morte": "Peschiera del Garda",
+    "nascita": "Piovene Rocchette"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -66622,7 +66398,7 @@
    ],
    "treccani": "basilio-focaccia_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Montecorice",
+    "morte": "Agnone Cilento",
     "nascita": "Ortodonico"
    },
    "stato": "deceduto",
@@ -66935,7 +66711,6 @@
    "partiti": [
     "Partito Liberale Italiano"
    ],
-   "chiave_senato": "benedetto croce",
    "id_camera": "27710",
    "nascita_camera": "1866-02-25",
    "gruppo_eletto": "UNIONE DEMOCRATICA NAZIONALE",
@@ -67595,8 +67370,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bologna",
-    "nascita": "Trento"
+    "nascita": "Trento",
+    "morte": "Bologna"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -71067,7 +70842,6 @@
    ],
    "chiave_senato": "bortolo galletto",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303314",
    "genere": "m",
    "elezioni": {
@@ -72849,6 +72623,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Capalbio"
    },
    "stato": "deceduto",
@@ -73030,8 +72805,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Ovaro",
-    "morte": "Tolmezzo"
+    "morte": "Tolmezzo",
+    "nascita": "Ovaro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -77006,7 +76781,6 @@
    "id_camera": "26100",
    "nascita_camera": "1910-05-15",
    "gruppo_eletto": "UNITA' SOCIALISTA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "26100",
    "genere": "m",
    "studi": "Insegnante",
@@ -77208,10 +76982,10 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "carla nespolo",
    "id_camera": "16290",
    "nascita_camera": "1943-03-04",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
+   "aggancio": "data di nascita",
    "anagrafe_camera": "16290",
    "genere": "f",
    "studi": "Laurea in filosofia; insegnante",
@@ -77224,17 +76998,8 @@
     "VIII": [
      "C",
      "Cuneo"
-    ],
-    "IX": [
-     "S",
-     "Piemonte"
-    ],
-    "X": [
-     "S",
-     "Piemonte"
     ]
    },
-   "scheda_senato": "10:1693",
    "gruppi": [
     [
      "VII",
@@ -77249,20 +77014,6 @@
      "PCI",
      "1979-06-20",
      "1983-07-11"
-    ],
-    [
-     "IX",
-     "S",
-     "PCI",
-     "1983-07-19",
-     "1987-07-01"
-    ],
-    [
-     "X",
-     "S",
-     "PCI",
-     "1987-07-09",
-     "1992-04-22"
     ]
    ],
    "treccani": "carla-federica-nespolo",
@@ -79451,7 +79202,6 @@
    "id_camera": "18190",
    "nascita_camera": "1925-09-19",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "18190",
    "genere": "m",
    "studi": "Licenza media superiore; sindacalista",
@@ -79970,6 +79720,7 @@
    "id_camera": "29420",
    "nascita_camera": "1943-05-15",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "29420",
    "genere": "m",
    "studi": "Laurea in giurisprudenza",
@@ -80058,6 +79809,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Maiori"
    },
    "stato": "deceduto",
@@ -82158,7 +81910,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "carlo merolli",
    "id_camera": "200613",
    "nascita_camera": "1927-02-10",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -83467,8 +83218,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Roma",
-    "nascita": "Milano"
+    "nascita": "Milano",
+    "morte": "Roma"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -86747,7 +86498,6 @@
    ],
    "chiave_senato": "carmelo latino",
    "gruppo_eletto": "PSDI",
-   "fonte_morte": "Senato",
    "elezioni": {
     "VI": [
      "S",
@@ -86950,13 +86700,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Questore del Senato",
-     "da": "1987-07-09",
-     "a": "1992-04-22"
+     "da": "1983-07-19",
+     "a": "1987-07-01"
     },
     {
      "carica": "Questore del Senato",
-     "da": "1983-07-19",
-     "a": "1987-07-01"
+     "da": "1987-07-09",
+     "a": "1992-04-22"
     },
     {
      "carica": "Questore del Senato",
@@ -88133,6 +87883,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Pisa",
     "nascita": "Taranto"
    },
    "stato": "deceduto",
@@ -88272,14 +88023,12 @@
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/CelesteBastianetto.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Celeste_Bastianetto",
    "mandati": [
-    "Costituente",
-    "I"
+    "Costituente"
    ],
    "cariche": [
     "deputato dell'Assemblea Costituente della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "bastianetto celeste",
    "id_camera": "12230",
    "nascita_camera": "1899-07-20",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -88291,22 +88040,8 @@
     "Costituente": [
      "C",
      "Venezia"
-    ],
-    "I": [
-     "S",
-     "Veneto"
     ]
    },
-   "scheda_senato": "1:9189",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "DC",
-     "1948-05-08",
-     "1953-06-24"
-    ]
-   ],
    "luoghi": {
     "morte": "Venezia",
     "nascita": "San Donà di Piave"
@@ -89347,7 +89082,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Tripoli"
+    "nascita": "Tripoli",
+    "morte": "Magenta"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -89576,7 +89312,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Roma"
+    "nascita": "Roma",
+    "morte": "Roma"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -89879,8 +89616,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Châtillon",
-    "nascita": "Saint-Vincent"
+    "nascita": "Saint-Vincent",
+    "morte": "Châtillon"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -90336,11 +90073,6 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente del Senato",
-     "da": "1958-06-12",
-     "a": "1963-05-15"
-    },
-    {
-     "carica": "Presidente del Senato",
      "da": "1963-05-16",
      "a": "1967-11-07"
     },
@@ -90348,6 +90080,11 @@
      "carica": "Presidente del Senato",
      "da": "1953-06-25",
      "a": "1958-06-11"
+    },
+    {
+     "carica": "Presidente del Senato",
+     "da": "1958-06-12",
+     "a": "1963-05-15"
     },
     {
      "carica": "Presidente del Gruppo Misto",
@@ -94055,7 +93792,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Giorgio Monferrato"
+    "nascita": "San Giorgio Monferrato",
+    "morte": "San Giorgio Monferrato"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -94884,7 +94622,6 @@
    ],
    "chiave_senato": "claudio villi",
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301227",
    "genere": "m",
    "elezioni": {
@@ -95754,7 +95491,7 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Ceppaloni"
+    "nascita": "San Giovanni di Ceppaloni"
    },
    "stato": "vivente",
    "non_eletto": false,
@@ -95896,8 +95633,8 @@
     ]
    },
    "luoghi": {
-    "nascita": "Catania",
-    "morte": "Palermo"
+    "morte": "Palermo",
+    "nascita": "Catania"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -96052,8 +95789,8 @@
    ],
    "partiti": [],
    "luoghi": {
-    "morte": "Catania",
-    "nascita": "Catania"
+    "nascita": "Catania",
+    "morte": "Catania"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -98287,8 +98024,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lamezia Terme",
-    "nascita": "Chiaravalle Centrale"
+    "nascita": "Chiaravalle Centrale",
+    "morte": "Lamezia Terme"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -99268,13 +99005,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Questore del Senato",
-     "da": "1979-06-26",
-     "a": "1983-01-04"
+     "da": "1976-07-09",
+     "a": "1979-06-19"
     },
     {
      "carica": "Questore del Senato",
-     "da": "1976-07-09",
-     "a": "1979-06-19"
+     "da": "1979-06-26",
+     "a": "1983-01-04"
     }
    ],
    "elezioni": {
@@ -99328,8 +99065,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Circello",
-    "morte": "Telese Terme"
+    "morte": "Telese Terme",
+    "nascita": "Circello"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -100271,8 +100008,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Arcispedale S. Maria Nuova (Reggio nell'Emilia)",
-    "nascita": "Villa Minozzo"
+    "nascita": "Villa Minozzo",
+    "morte": "Arcispedale S. Maria Nuova (Reggio nell'Emilia)"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -101404,8 +101141,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Supino",
-    "morte": "Colleferro"
+    "morte": "Colleferro",
+    "nascita": "Supino"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -102100,13 +101837,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1979-06-26",
-     "a": "1983-07-11"
+     "da": "1976-07-09",
+     "a": "1979-06-19"
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1976-07-09",
-     "a": "1979-06-19"
+     "da": "1979-06-26",
+     "a": "1983-07-11"
     },
     {
      "carica": "Presidente del Gruppo Partito Socialista Italiano di Unita'Proletaria",
@@ -102978,8 +102715,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Arzignano",
-    "nascita": "San Bonifacio"
+    "nascita": "San Bonifacio",
+    "morte": "Arzignano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -103076,7 +102813,7 @@
    ],
    "luoghi": {
     "morte": "Genova",
-    "nascita": "Palaia"
+    "nascita": "Montefoscoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -104093,6 +103830,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Verona"
    },
    "stato": "deceduto",
@@ -105672,8 +105410,8 @@
   {
    "qid": "Q60978783",
    "nome": "Domenico Buccini",
-   "nascita": "1919-05",
-   "prec_nascita": "mese",
+   "nascita": "1919-05-01",
+   "prec_nascita": "giorno",
    "morte": "2008-11-11",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Domenico%20Buccini%20Avezzano.jpg",
@@ -105707,8 +105445,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Avezzano",
-    "nascita": "Cocullo"
+    "nascita": "Cocullo",
+    "morte": "Avezzano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -107018,51 +106756,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S6741",
-   "nome": "Domenico Gaudio",
-   "nascita": "1916-07-05",
-   "prec_nascita": "giorno",
-   "morte": "2000-10-05",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "domenico gaudio",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Insegnante, avvocato",
-   "luoghi": {
-    "nascita": "Mendicino"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "301152",
-   "elezioni": {
-    "VI": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "6:6741",
-   "gruppi": [
-    [
-     "VI",
-     "S",
-     "DC",
-     "1972-05-25",
-     "1976-07-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q21587668",
    "nome": "Domenico Grisolia",
    "nascita": "1906-10-15",
@@ -108359,6 +108052,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Napoli"
    },
    "stato": "deceduto",
@@ -109542,8 +109236,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "California",
-    "morte": "Castelfranco Veneto"
+    "morte": "Castelfranco Veneto",
+    "nascita": "McCloud"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -112936,14 +112630,12 @@
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/EduardoDiGiovanni.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Eduardo_Di_Giovanni",
    "mandati": [
-    "Costituente",
-    "I"
+    "Costituente"
    ],
    "cariche": [
     "deputato dell'Assemblea Costituente della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "di eduardo giovanni",
    "id_camera": "27780",
    "nascita_camera": "1875-11-07",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
@@ -112965,16 +112657,6 @@
      "Catania"
     ]
    },
-   "scheda_senato": "1:9264",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "US",
-     "1948-05-08",
-     "1953-06-24"
-    ]
-   ],
    "luoghi": {
     "morte": "Roma",
     "nascita": "Siracusa"
@@ -116748,6 +116430,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Asti"
    },
    "stato": "deceduto",
@@ -117220,8 +116903,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Biella",
-    "nascita": "Mezzana Mortigliengo"
+    "nascita": "Mezzana Mortigliengo",
+    "morte": "Biella"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -118261,7 +117944,6 @@
    "nascita_camera": "1939-01-14",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
    "registro_muto": "Camera dei deputati",
-   "fonte_morte": "Wikipedia",
    "anagrafe_camera": "32680",
    "genere": "m",
    "studi": "Laurea in ingegneria",
@@ -118294,7 +117976,8 @@
     "cofirmate": 27
    },
    "luoghi": {
-    "nascita": "Gonnosnò"
+    "nascita": "Gonnosnò",
+    "morte": "Pirri"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -118324,7 +118007,6 @@
    "id_camera": "28050",
    "nascita_camera": "1877-11-25",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "28050",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -118811,15 +118493,12 @@
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/EmilioCanevari.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Emilio_Canevari",
    "mandati": [
-    "Costituente",
-    "I",
-    "II"
+    "Costituente"
    ],
    "cariche": [
     "deputato dell'Assemblea Costituente della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "canevari emilio",
    "id_camera": "27450",
    "nascita_camera": "1880-01-21",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
@@ -118858,29 +118537,8 @@
     "Costituente": [
      "C",
      "Milano"
-    ],
-    "II": [
-     "S",
-     "Lombardia"
     ]
    },
-   "scheda_senato": "2:9224",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "US",
-     "1948-05-08",
-     "1953-06-24"
-    ],
-    [
-     "II",
-     "S",
-     "LIB. SOC. REP.",
-     "1953-06-25",
-     "1958-06-11"
-    ]
-   ],
    "treccani": "emilio-canevari_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
@@ -120305,7 +119963,6 @@
    ],
    "chiave_senato": "emilio pulli",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "200779",
    "genere": "m",
    "elezioni": {
@@ -120337,8 +119994,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Martina Franca",
-    "nascita": "Squinzano"
+    "nascita": "Squinzano",
+    "morte": "Martina Franca"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -120436,7 +120093,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "emilio rubbi",
    "id_camera": "16650",
    "nascita_camera": "1930-06-15",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -122735,14 +122391,14 @@
      "a": "1967-11-07"
     },
     {
-     "carica": "Presidente del Senato",
-     "da": "1967-11-08",
-     "a": "1968-06-04"
-    },
-    {
      "carica": "Vicepresidente del Senato",
      "da": "1960-10-12",
      "a": "1963-05-15"
+    },
+    {
+     "carica": "Presidente del Senato",
+     "da": "1967-11-08",
+     "a": "1968-06-04"
     },
     {
      "carica": "Presidente della Commissione Consultiva per l'Emanazione di Norme Relative alle Circoscrizioni Territoriali e alle Piante Organiche degli Uffici Giudiziari",
@@ -123611,50 +123267,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "Q2119365",
-   "nome": "Enrico Falck",
-   "nascita": "1899-01-21",
-   "prec_nascita": "giorno",
-   "morte": "1953-06-15",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Enrico%20Falck.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Enrico_Falck_(imprenditore_1899)",
-   "mandati": [
-    "I"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "enrico falck",
-   "dal_senato": true,
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "303309",
-   "genere": "m",
-   "elezioni": {
-    "I": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "1:9271",
-   "studi": "Industriale",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "DC",
-     "1948-05-08",
-     "1953-06-24"
-    ]
-   ],
-   "luoghi": {
-    "morte": "Milano",
-    "nascita": "Lecco"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q3054632",
    "nome": "Enrico Ferri",
    "nascita": "1942-02-17",
@@ -123872,7 +123484,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Genova"
+    "nascita": "Genova",
+    "morte": "Genova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -124685,8 +124298,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Acqualagna",
     "morte": "Bascapè",
+    "nascita": "Acqualagna",
     "sepoltura": "cimitero di Matelica"
    },
    "stato": "deceduto",
@@ -126018,7 +125631,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "enrico roselli",
    "id_camera": "26840",
    "nascita_camera": "1909-10-30",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -126884,7 +126496,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "capalozza enzo",
    "id_camera": "18150",
    "nascita_camera": "1908-08-21",
    "gruppo_eletto": "COMUNISTA",
@@ -128197,7 +127808,6 @@
    ],
    "chiave_senato": "enzo zotti",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "201002",
    "genere": "m",
    "elezioni": {
@@ -128508,7 +128118,6 @@
    ],
    "chiave_senato": "epifanio la porta",
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301418",
    "genere": "m",
    "elezioni": {
@@ -128695,7 +128304,6 @@
    "id_camera": "10040",
    "nascita_camera": "1905-10-31",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "10040",
    "genere": "m",
    "studi": "Laurea in giurisprudenza e scienze politiche; avvocato",
@@ -133054,8 +132662,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Reggio Calabria",
-    "morte": "Reggio Calabria"
+    "morte": "Reggio Calabria",
+    "nascita": "Gallico"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -133762,6 +133370,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Prato",
     "nascita": "Brozzi"
    },
    "stato": "deceduto",
@@ -134541,6 +134150,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Novara",
     "nascita": "Mezzomerico"
    },
    "stato": "deceduto",
@@ -134550,15 +134160,14 @@
   {
    "qid": "Q3736397",
    "nome": "Ezio Maria Gray",
-   "nascita": "1884-10-09",
+   "nascita": "1885-10-09",
    "prec_nascita": "giorno",
    "morte": "1969-02-08",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Gray%20IV.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Ezio_Maria_Gray",
    "mandati": [
-    "II",
-    "IV"
+    "II"
    ],
    "cariche": [
     "deputato della Repubblica Italiana"
@@ -134567,7 +134176,6 @@
     "Associazione Nazionalista Italiana",
     "Partito Nazionale Fascista"
    ],
-   "chiave_senato": "ezio gray",
    "id_camera": "18930",
    "nascita_camera": "1885-10-09",
    "gruppo_eletto": "MOVIMENTO SOCIALE ITALIANO",
@@ -134579,13 +134187,8 @@
     "II": [
      "C",
      "Roma"
-    ],
-    "IV": [
-     "S",
-     "Lazio"
     ]
    },
-   "scheda_senato": "4:9659",
    "gruppi": [
     [
      "II",
@@ -134593,20 +134196,6 @@
      "MSI",
      "1953-07-22",
      "1958-06-11"
-    ],
-    [
-     "IV",
-     "S",
-     "MSI",
-     "1963-05-16",
-     "1965-03-30"
-    ],
-    [
-     "IV",
-     "S",
-     "MSI",
-     "1965-03-31",
-     "1968-06-04"
     ]
    ],
    "treccani": "ezio-maria-gray_(Dizionario-Biografico)",
@@ -134746,7 +134335,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "ezio santarelli",
    "id_camera": "19880",
    "nascita_camera": "1921-03-14",
    "gruppo_eletto": "COMUNISTA",
@@ -136003,6 +135591,7 @@
    "id_camera": "33820",
    "nascita_camera": "1948-01-22",
    "gruppo_eletto": "COMUNISTA - PDS",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "33820",
    "genere": "m",
    "studi": "Laurea in filosofia; giornalista",
@@ -137054,6 +136643,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Brescia",
     "nascita": "Travagliato"
    },
    "stato": "deceduto",
@@ -138260,8 +137850,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Filadelfia",
-    "morte": "Gela"
+    "morte": "Gela",
+    "nascita": "Filadelfia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -138419,8 +138009,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bruino",
-    "nascita": "Collegno"
+    "nascita": "Collegno",
+    "morte": "Bruino"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -138911,8 +138501,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cuggiono",
-    "morte": "Inveruno"
+    "morte": "Inveruno",
+    "nascita": "Cuggiono"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -139185,44 +138775,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Udine"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q19838950",
-   "nome": "Felice Platone",
-   "nascita": "1896-01-11",
-   "prec_nascita": "giorno",
-   "morte": "1962-10-08",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Felice%20Platone%201962.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Felice_Platone_(1896)",
-   "mandati": [
-    "Costituente"
-   ],
-   "cariche": [
-    "deputato dell'Assemblea Costituente della Repubblica Italiana"
-   ],
-   "partiti": [],
-   "id_camera": "13740",
-   "nascita_camera": "1896-01-11",
-   "gruppo_eletto": "COMUNISTA",
-   "anagrafe_camera": "13740",
-   "genere": "m",
-   "studi": "Laurea in giurisprudenza; avvocato",
-   "storia_camera": "felice-platone-18960111",
-   "elezioni": {
-    "Costituente": [
-     "C",
-     "Cuneo"
-    ]
-   },
-   "luoghi": {
-    "morte": "Asti",
-    "nascita": "Rignano Flaminio"
+    "morte": "Udine",
+    "nascita": "Valdieri"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -139280,6 +138834,43 @@
    "luoghi": {
     "morte": "Asti",
     "nascita": "Azzano d'Asti"
+   },
+   "stato": "deceduto",
+   "non_eletto": false,
+   "hall_of_fame": false
+  },
+  {
+   "qid": "Q19838950",
+   "nome": "Felice Platone",
+   "nascita": "1896-01-11",
+   "prec_nascita": "giorno",
+   "morte": "1962-10-08",
+   "prec_morte": "giorno",
+   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Felice%20Platone%201962.jpg",
+   "wikipedia": "https://it.wikipedia.org/wiki/Felice_Platone_(1896)",
+   "mandati": [
+    "Costituente"
+   ],
+   "cariche": [
+    "deputato dell'Assemblea Costituente della Repubblica Italiana"
+   ],
+   "partiti": [],
+   "id_camera": "13740",
+   "nascita_camera": "1896-01-11",
+   "gruppo_eletto": "COMUNISTA",
+   "anagrafe_camera": "13740",
+   "genere": "m",
+   "studi": "Laurea in giurisprudenza; avvocato",
+   "storia_camera": "felice-platone-18960111",
+   "elezioni": {
+    "Costituente": [
+     "C",
+     "Cuneo"
+    ]
+   },
+   "luoghi": {
+    "morte": "Asti",
+    "nascita": "Rignano Flaminio"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -140959,6 +140550,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Aversa",
     "nascita": "Aversa"
    },
    "stato": "deceduto",
@@ -141843,51 +141435,6 @@
    "hall_of_fame": true,
    "cursus": "Affari Sociali (1993-1994)",
    "partito_hof": "PSI"
-  },
-  {
-   "qid": "S9644",
-   "nome": "Fernando Colombi Guidotti",
-   "nascita": "1892-06-02",
-   "prec_nascita": "giorno",
-   "morte": "1968-07-18",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "colombi fernando guidotti",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Pellegrino Parmense"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PLI",
-   "anagrafe_camera": "304484",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Emilia Romagna"
-    ]
-   },
-   "scheda_senato": "4:9644",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PLI",
-     "1968-03-07",
-     "1968-06-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
   },
   {
    "qid": "Q106675072",
@@ -142861,7 +142408,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Novara"
+    "nascita": "Novara",
+    "morte": "Novara"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -143985,7 +143533,6 @@
    ],
    "chiave_senato": "caminiti filippo",
    "gruppo_eletto": "Liberale",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300779",
    "genere": "m",
    "elezioni": {
@@ -144631,13 +144178,13 @@
    },
    "incarichi_parlamento": [
     {
-     "carica": "Presidente della Commissione Parlamentare per la Vigilanza sulle Radiodiffusioni",
-     "da": "1956-07-06",
+     "carica": "Presidente della V Commissione Difesa",
+     "da": "1957-07-01",
      "a": "1958-06-11"
     },
     {
-     "carica": "Presidente della V Commissione Difesa",
-     "da": "1957-07-01",
+     "carica": "Presidente della Commissione Parlamentare per la Vigilanza sulle Radiodiffusioni",
+     "da": "1956-07-06",
      "a": "1958-06-11"
     }
    ],
@@ -145410,8 +144957,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Montefranco",
-    "morte": "Terni"
+    "morte": "Terni",
+    "nascita": "Montefranco"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -149816,7 +149363,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Capodimonte"
+    "nascita": "Capodimonte",
+    "morte": "Capodimonte"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -150153,51 +149701,6 @@
     "nascita": "Foggia",
     "morte": "Foggia"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9514",
-   "nome": "Francesco Calauti",
-   "nascita": "1889-07-16",
-   "prec_nascita": "giorno",
-   "morte": "1966-08-07",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "II"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "calauti francesco",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Medico",
-   "luoghi": {
-    "nascita": "Siderno"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "303606",
-   "elezioni": {
-    "II": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "2:9514",
-   "gruppi": [
-    [
-     "II",
-     "S",
-     "DC",
-     "1953-06-25",
-     "1958-06-11"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -151338,7 +150841,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Messina"
+    "nascita": "Messina",
+    "morte": "Patti"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -152711,7 +152215,6 @@
    ],
    "chiave_senato": "bosio de francesco",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300832",
    "genere": "m",
    "elezioni": {
@@ -155997,8 +155500,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Maddaloni",
-    "morte": "Santa Maria Capua Vetere"
+    "morte": "Santa Maria Capua Vetere",
+    "nascita": "Maddaloni"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -156432,7 +155935,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Genova"
+    "nascita": "Genova",
+    "morte": "Genova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -159215,8 +158719,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Torino",
-    "nascita": "Trieste"
+    "nascita": "Trieste",
+    "morte": "Torino"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -160237,7 +159741,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Andria"
+    "nascita": "Andria",
+    "morte": "Andria"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -160297,6 +159802,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Cagliari",
     "nascita": "Serramanna"
    },
    "stato": "deceduto",
@@ -160744,58 +160250,6 @@
     "morte": "Roma",
     "nascita": "Riesi"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9562",
-   "nome": "Francesco Rogadeo",
-   "nascita": "1892-11-08",
-   "prec_nascita": "giorno",
-   "morte": "1985-09-08",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "II"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "francesco rogadeo",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Ammiraglio di divisione in congedo assoluto",
-   "luoghi": {
-    "nascita": "Napoli"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PNM",
-   "anagrafe_camera": "300849",
-   "elezioni": {
-    "II": [
-     "S",
-     "Puglia"
-    ]
-   },
-   "scheda_senato": "2:9562",
-   "gruppi": [
-    [
-     "II",
-     "S",
-     "PNM",
-     "1953-06-25",
-     "1956-11-07"
-    ],
-    [
-     "II",
-     "S",
-     "PNM",
-     "1956-11-07",
-     "1958-06-11"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -161496,8 +160950,8 @@
    "treccani": "francesco-saverio-nitti_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Melfi",
-    "sepoltura": "cimitero del Verano"
+    "sepoltura": "cimitero del Verano",
+    "nascita": "Melfi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -161576,6 +161030,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Napoli",
     "nascita": "Carinola"
    },
    "stato": "deceduto",
@@ -161860,8 +161315,8 @@
   {
    "qid": "Q57302915",
    "nome": "Francesco Sobrero",
-   "nascita": "1925-04",
-   "prec_nascita": "mese",
+   "nascita": "1925-04-01",
+   "prec_nascita": "giorno",
    "morte": "2012-10-24",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Francesco%20Sobrero.jpg",
@@ -162473,6 +161928,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Gravina in Puglia",
     "nascita": "San Giovanni a Teduccio"
    },
    "stato": "deceduto",
@@ -167237,8 +166693,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Latina",
-    "nascita": "Valmontone"
+    "nascita": "Valmontone",
+    "morte": "Latina"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -168007,8 +167463,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gattico",
-    "morte": "Arona"
+    "morte": "Arona",
+    "nascita": "Gattico"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -168144,41 +167600,6 @@
     "nascita": "Roma",
     "morte": "Cortina d'Ampezzo"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S1877",
-   "nome": "Franco Pilla",
-   "nascita": "1924-10-31",
-   "prec_nascita": "giorno",
-   "morte": "1992-12-02",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "X"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "franco pilla",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": null,
-   "luoghi": {
-    "nascita": "Cessalto"
-   },
-   "fonte_morte": "Senato",
-   "anagrafe_camera": "301373",
-   "elezioni": {
-    "X": [
-     "S",
-     "Veneto"
-    ]
-   },
-   "scheda_senato": "10:1877",
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -173513,6 +172934,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Cavallino",
     "nascita": "Galatina"
    },
    "stato": "deceduto",
@@ -174159,8 +173581,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Castiglione delle Stiviere",
-    "morte": "San Giovanni al Natisone"
+    "morte": "San Giovanni al Natisone",
+    "nascita": "Castiglione delle Stiviere"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -175176,6 +174598,9 @@
      "Q3767374"
     ]
    ],
+   "luoghi": {
+    "nascita": "Palermo"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -175922,8 +175347,8 @@
    ],
    "luoghi": {
     "morte": "Milano",
-    "sepoltura": "cimitero monumentale di Milano",
-    "nascita": "Pontedera"
+    "nascita": "Pontedera",
+    "sepoltura": "cimitero monumentale di Milano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -176331,6 +175756,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Sassari",
     "nascita": "Alghero"
    },
    "stato": "deceduto",
@@ -177134,6 +176560,9 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Napoli"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -178346,8 +177775,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Casoli",
-    "morte": "Francavilla al Mare"
+    "morte": "Francavilla al Mare",
+    "nascita": "Casoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -178752,7 +178181,7 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Miradolo Terme"
+    "nascita": "Camporinaldo"
    },
    "stato": "vivente",
    "non_eletto": false,
@@ -179880,7 +179309,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gussola"
+    "nascita": "Gussola",
+    "morte": "Bozzolo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -180002,7 +179432,7 @@
    ],
    "luoghi": {
     "morte": "Trieste",
-    "nascita": "Comune di Isola"
+    "nascita": "Isola (Slovenia)"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -180659,7 +180089,7 @@
    "treccani": "giacomo-ferrari_(Dizionario-Biografico)",
    "luoghi": {
     "nascita": "Langhirano",
-    "morte": "Corniglio"
+    "morte": "Bosco"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -181167,51 +180597,6 @@
     "nascita": "Cosenza",
     "morte": "Cosenza"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9611",
-   "nome": "Giacomo Ottolenghi",
-   "nascita": "1906-04-03",
-   "prec_nascita": "giorno",
-   "morte": "1974-10-01",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "III"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "giacomo ottolenghi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Vicenza"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PSI",
-   "anagrafe_camera": "303751",
-   "elezioni": {
-    "III": [
-     "S",
-     "Emilia Romagna"
-    ]
-   },
-   "scheda_senato": "3:9611",
-   "gruppi": [
-    [
-     "III",
-     "S",
-     "PSI",
-     "1958-06-12",
-     "1963-05-15"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -181757,6 +181142,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Brescia",
     "nascita": "Ceto"
    },
    "stato": "deceduto",
@@ -181786,7 +181172,6 @@
    "nascita_camera": "1934-08-03",
    "gruppo_eletto": "COMUNISTA",
    "registro_muto": "Camera dei deputati",
-   "fonte_morte": "Wikipedia",
    "anagrafe_camera": "30600",
    "genere": "m",
    "storia_camera": "giacomo-antonio-schettini-19340803",
@@ -181810,6 +181195,7 @@
     "cofirmate": 36
    },
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Trecchina"
    },
    "stato": "deceduto",
@@ -183095,8 +182481,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Merate",
-    "morte": "Borgosesia"
+    "morte": "Borgosesia",
+    "nascita": "Merate"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -183900,8 +183286,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Perugia",
-    "morte": "Perugia"
+    "morte": "Perugia",
+    "nascita": "Perugia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -186377,7 +185763,6 @@
    "nascita_camera": "1949-12-20",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
    "registro_muto": "Camera dei deputati",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "33800",
    "genere": "m",
    "studi": "Laurea in scienze politiche; dirigente pubblico",
@@ -192404,8 +191789,8 @@
    "incarichi_parlamento": [
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1992-04-30",
-     "a": "1994-04-14"
+     "da": "1985-07-10",
+     "a": "1987-07-01"
     },
     {
      "carica": "Vicepresidente del Senato",
@@ -192414,8 +191799,8 @@
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1985-07-10",
-     "a": "1987-07-01"
+     "da": "1992-04-30",
+     "a": "1994-04-14"
     },
     {
      "carica": "Presidente della Commissione Parlamentare per il Parere al Governo sulle Norme Delegate in Materia di Nuova Tariffa Generale dei Dazi Doganali L. 13/1965",
@@ -192494,8 +191879,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Sermide",
-    "morte": "Rodigo"
+    "morte": "Rodigo",
+    "nascita": "Sermide"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -193717,8 +193102,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Salsomaggiore Terme",
-    "sepoltura": "cimitero del Verano"
+    "sepoltura": "cimitero del Verano",
+    "nascita": "Salsomaggiore Terme"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -195720,8 +195105,8 @@
    "incarichi_parlamento": [
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1992-04-30",
-     "a": "1994-04-14"
+     "da": "1983-07-19",
+     "a": "1987-07-01"
     },
     {
      "carica": "Vicepresidente del Senato",
@@ -195730,8 +195115,8 @@
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1983-07-19",
-     "a": "1987-07-01"
+     "da": "1992-04-30",
+     "a": "1994-04-14"
     },
     {
      "carica": "Presidente della Commissione Parlamentare d'Inchiesta sulla Dignita'e Condizione Sociale dell'Anziano",
@@ -200424,83 +199809,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "Q107355381",
-   "nome": "Giovambattista Grimaldi",
-   "nascita": "1902-06-27",
-   "prec_nascita": "giorno",
-   "morte": "1992-02-27",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Grimaldi%20IV.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Luigi_Grimaldi_(politico)",
-   "mandati": [
-    "IV",
-    "V"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "grimaldi luigi",
-   "dal_senato": true,
-   "id_camera": "8710",
-   "nascita_camera": "1923-05-08",
-   "gruppo_eletto": "COMUNISTA",
-   "fonte_morte": "Senato",
-   "anagrafe_camera": "8710",
-   "genere": "m",
-   "studi": "Laurea in giurisprudenza",
-   "storia_camera": "giovambattista-grimaldi-19230508",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Sicilia"
-    ],
-    "V": [
-     "S",
-     "Sicilia"
-    ]
-   },
-   "scheda_senato": "5:6761",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "MSI",
-     "1963-05-16",
-     "1968-06-04"
-    ],
-    [
-     "IV",
-     "C",
-     "PCI",
-     "1963-07-01",
-     "1968-06-04"
-    ],
-    [
-     "V",
-     "S",
-     "MSI",
-     "1968-06-05",
-     "1972-05-24"
-    ],
-    [
-     "V",
-     "C",
-     "MISTO",
-     "1968-07-09",
-     "1972-05-24"
-    ]
-   ],
-   "proposte": {
-    "primo": 1,
-    "cofirmate": 29
-   },
-   "luoghi": {
-    "nascita": "Enna"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q20089928",
    "nome": "Giovan Battista Raja",
    "nascita": "1884-02-04",
@@ -200677,7 +199985,6 @@
    "id_camera": "22530",
    "nascita_camera": "1944-07-24",
    "gruppo_eletto": "MOVIMENTO SOCIALE ITALIANO - DESTRA NAZIONALE",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "22530",
    "genere": "f",
    "storia_camera": "giovanbattista-davoli-19440724",
@@ -202614,7 +201921,6 @@
    ],
    "chiave_senato": "battista boeri giovanni",
    "gruppo_eletto": "Repubblicano",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303289",
    "genere": "m",
    "consulta": 1,
@@ -202781,8 +202087,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Mirano",
-    "nascita": "Montecchio Maggiore"
+    "nascita": "Montecchio Maggiore",
+    "morte": "Mirano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -202791,8 +202097,8 @@
   {
    "qid": "Q55979320",
    "nome": "Giovanni Battista Carron",
-   "nascita": "1910-04",
-   "prec_nascita": "mese",
+   "nascita": "1910-04-01",
+   "prec_nascita": "giorno",
    "morte": "1991-04-07",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Battista%20Carron%20I.jpg",
@@ -202941,8 +202247,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bosa",
-    "nascita": "Olzai"
+    "nascita": "Olzai",
+    "morte": "Bosa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -204005,8 +203311,8 @@
    ],
    "luoghi": {
     "nascita": "Monza",
-    "morte": "Predazzo",
-    "sepoltura": "cimitero urbano di Monza"
+    "sepoltura": "cimitero urbano di Monza",
+    "morte": "Predazzo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -204092,63 +203398,6 @@
     "nascita": "Venezia",
     "morte": "Savona"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6559",
-   "nome": "Giovanni Bellinzona",
-   "nascita": "1928-08-09",
-   "prec_nascita": "giorno",
-   "morte": "2005-09-01",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VII",
-    "VIII"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "bellinzona giovanni",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Operaio",
-   "luoghi": {
-    "nascita": "Voghera"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "301234",
-   "elezioni": {
-    "VII": [
-     "S",
-     "Lombardia"
-    ],
-    "VIII": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "8:6559",
-   "gruppi": [
-    [
-     "VII",
-     "S",
-     "PCI",
-     "1976-07-05",
-     "1979-06-19"
-    ],
-    [
-     "VIII",
-     "S",
-     "PCI",
-     "1979-06-20",
-     "1983-07-11"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -205165,8 +204414,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Bologna",
-    "morte": "Bologna"
+    "morte": "Bologna",
+    "nascita": "Bologna"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -206406,7 +205655,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Santa Margherita di Staffora"
+    "nascita": "Santa Margherita di Staffora",
+    "morte": "Santa Margherita di Staffora"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -208265,7 +207515,6 @@
    "id_camera": "15440",
    "nascita_camera": "1926-09-23",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "15440",
    "genere": "m",
    "studi": "Licenza elementare; operaio, sindacalista",
@@ -208323,6 +207572,9 @@
      16666
     ]
    ],
+   "luoghi": {
+    "nascita": "Palermo"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -209919,8 +209171,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Dronero",
-    "nascita": "Roccavione"
+    "nascita": "Roccavione",
+    "morte": "Dronero"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -211691,8 +210943,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Londra",
-    "morte": "Roma"
+    "morte": "Roma",
+    "nascita": "Londra"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -211843,7 +211095,7 @@
    "nome": "Giovanni Manzolini",
    "nascita": "1940-05-11",
    "prec_nascita": "giorno",
-   "morte": "2026-01-11",
+   "morte": "2026-01-12",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Manzolini%20X.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Giovanni_Manzolini_(politico)",
@@ -211859,7 +211111,6 @@
    "id_camera": "29960",
    "nascita_camera": "1940-05-11",
    "gruppo_eletto": "PARTITO SOCIALISTA DEMOCRATICO ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "29960",
    "genere": "m",
    "incarichi_governo": [
@@ -211924,6 +211175,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Napoli"
    },
    "stato": "deceduto",
@@ -214447,14 +213699,12 @@
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giovanni%20Persico.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Giovanni_Persico_(politico_1878)",
    "mandati": [
-    "Costituente",
-    "I"
+    "Costituente"
    ],
    "cariche": [
     "deputato dell'Assemblea Costituente della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "giovanni persico",
    "id_camera": "28340",
    "nascita_camera": "1878-12-30",
    "gruppo_eletto": "DEMOCRAZIA DEL LAVORO",
@@ -214489,23 +213739,6 @@
      "Napoli"
     ]
    },
-   "incarichi_parlamento": [
-    {
-     "carica": "Presidente della 2ª Commissione Permanente (Giustizia e Autorizzazioni a Procedere)",
-     "da": "1948-06-16",
-     "a": "1953-06-24"
-    }
-   ],
-   "scheda_senato": "1:9384",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "US",
-     "1948-05-08",
-     "1953-06-24"
-    ]
-   ],
    "luoghi": {
     "morte": "Roma",
     "nascita": "Benevento"
@@ -215529,8 +214762,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Calvisano",
-    "morte": "Lonato del Garda"
+    "morte": "Lonato del Garda",
+    "nascita": "Calvisano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -216010,7 +215243,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Scicli"
+    "nascita": "Scicli",
+    "morte": "Modica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -216650,8 +215884,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lavagna",
-    "nascita": "Chiavari"
+    "nascita": "Chiavari",
+    "morte": "Lavagna"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -217043,7 +216277,7 @@
     ],
     "X": [
      "S",
-     "a vita"
+     "Lombardia"
     ],
     "XI": [
      "S",
@@ -217053,13 +216287,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente del Senato",
-     "da": "1992-04-24",
-     "a": "1994-04-14"
+     "da": "1987-07-02",
+     "a": "1992-04-22"
     },
     {
      "carica": "Presidente del Senato",
-     "da": "1987-07-02",
-     "a": "1992-04-22"
+     "da": "1992-04-24",
+     "a": "1994-04-14"
     },
     {
      "carica": "Presidente della 7ª Commissione Permanente (Istruzione Pubblica)",
@@ -220790,7 +220024,6 @@
    "partiti": [
     "Partito Socialista Italiano"
    ],
-   "chiave_senato": "giuliano vassalli",
    "id_camera": "27050",
    "nascita_camera": "1915-04-25",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO - PARTITO SOCIALISTA DEMOCRATICO ITALIANO UNIFICATI",
@@ -221173,7 +220406,6 @@
    "id_camera": "11210",
    "nascita_camera": "1902-02-01",
    "gruppo_eletto": "PARTITO REPUBBLICANO ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "11210",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; pubblicista",
@@ -225393,7 +224625,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cento"
+    "nascita": "Cento",
+    "morte": "Cento"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -226750,58 +225983,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S9654",
-   "nome": "Giuseppe Antonio Giancane",
-   "nascita": "1911-09-18",
-   "prec_nascita": "giorno",
-   "morte": "1979-06-01",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "antonio giancane giuseppe",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Impiegato (gestore depositi vari) amministrazione poste e telecomunicazioni - direzione di taranto",
-   "luoghi": {
-    "nascita": "Monteroni di Lecce"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PSI",
-   "anagrafe_camera": "300926",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Puglia"
-    ]
-   },
-   "scheda_senato": "4:9654",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PSI",
-     "1963-05-16",
-     "1966-11-10"
-    ],
-    [
-     "IV",
-     "S",
-     "PSI-PSDI UNIFICATI",
-     "1966-11-11",
-     "1968-06-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q3770006",
    "nome": "Giuseppe Arata",
    "nascita": "1901-08-29",
@@ -226885,8 +226066,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gragnano Trebbiense",
-    "morte": "Piacenza"
+    "morte": "Piacenza",
+    "nascita": "Gragnano Trebbiense"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -226993,8 +226174,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Lugano",
-    "nascita": "Milano"
+    "nascita": "Milano",
+    "morte": "Lugano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -227161,8 +226342,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Roma",
-    "nascita": "Pordenone"
+    "nascita": "Pordenone",
+    "morte": "Roma"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -228212,8 +227393,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Rimini",
-    "nascita": "Roncofreddo"
+    "nascita": "Roncofreddo",
+    "morte": "Rimini"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -228533,8 +227714,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gozzano",
-    "morte": "Biella"
+    "morte": "Biella",
+    "nascita": "Gozzano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -229832,50 +229013,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S6597",
-   "nome": "Giuseppe Borzi",
-   "nascita": "1931-02-10",
-   "prec_nascita": "giorno",
-   "morte": "2009-07-19",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VIII"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "borzi giuseppe",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Funzionario dell'inps",
-   "luoghi": {
-    "nascita": "Zagarolo"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "elezioni": {
-    "VIII": [
-     "S",
-     "Lazio"
-    ]
-   },
-   "scheda_senato": "8:6597",
-   "gruppi": [
-    [
-     "VIII",
-     "S",
-     "DC",
-     "1979-06-20",
-     "1983-07-11"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q56547104",
    "nome": "Giuseppe Bosia",
    "nascita": "1894-03-17",
@@ -230478,7 +229615,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "brusasca giuseppe",
    "id_camera": "18060",
    "nascita_camera": "1900-08-30",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -230745,8 +229881,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Siracusa",
-    "morte": "Viterbo"
+    "morte": "Viterbo",
+    "nascita": "Siracusa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -230772,7 +229908,6 @@
    "partiti": [
     "Blocco Nazionale della Libertà"
    ],
-   "chiave_senato": "buonocore giuseppe",
    "id_camera": "27420",
    "nascita_camera": "1876-06-06",
    "gruppo_eletto": "BLOCCO NAZIONALE DELLA LIBERTA'",
@@ -231710,7 +230845,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Martina Franca"
+    "nascita": "Martina Franca",
+    "morte": "Martina Franca"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -232109,8 +231245,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Sesto San Giovanni",
-    "nascita": "Voghera"
+    "nascita": "Voghera",
+    "morte": "Sesto San Giovanni"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -233068,7 +232204,7 @@
    "nome": "Giuseppe Cittadini",
    "nascita": "1926-02-09",
    "prec_nascita": "giorno",
-   "morte": "2006-02-01",
+   "morte": "2006-02-02",
    "prec_morte": "giorno",
    "foto": null,
    "wikipedia": "https://it.wikipedia.org/wiki/Giuseppe_Cittadini",
@@ -233082,7 +232218,6 @@
    "id_camera": "1710",
    "nascita_camera": "1926-02-09",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "1710",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -233933,7 +233068,7 @@
    "nome": "Giuseppe Damaggio",
    "nascita": "1906-07-16",
    "prec_nascita": "giorno",
-   "morte": "1954-05-19",
+   "morte": "1954-05-20",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Damaggio%20senato.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Giuseppe_Damaggio",
@@ -233948,7 +233083,6 @@
    ],
    "chiave_senato": "damaggio giuseppe",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "303304",
    "genere": "m",
    "elezioni": {
@@ -234900,8 +234034,8 @@
    ],
    "luoghi": {
     "morte": "Lecco",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Cerignola"
+    "nascita": "Cerignola",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -235484,51 +234618,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "Q55282064",
-   "nome": "Giuseppe Faravelli",
-   "nascita": "1896-05-29",
-   "prec_nascita": "giorno",
-   "morte": "1974-06-15",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": "https://it.wikipedia.org/wiki/Giuseppe_Faravelli",
-   "mandati": [
-    "III"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "faravelli giuseppe",
-   "dal_senato": true,
-   "gruppo_eletto": "Misto",
-   "anagrafe_camera": "303742",
-   "genere": "m",
-   "elezioni": {
-    "III": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "3:9593",
-   "studi": "Giornalista",
-   "gruppi": [
-    [
-     "III",
-     "S",
-     "MISTO",
-     "1962-01-17",
-     "1963-05-15"
-    ]
-   ],
-   "treccani": "giuseppe-faravelli_(Dizionario-Biografico)",
-   "luoghi": {
-    "morte": "Milano",
-    "nascita": "Broni"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q3770521",
    "nome": "Giuseppe Fasoli",
    "nascita": "1919-10-02",
@@ -235778,8 +234867,8 @@
    },
    "scheda_senato": "4:9653",
    "luoghi": {
-    "morte": "Tiriolo",
-    "nascita": "Locri"
+    "nascita": "Locri",
+    "morte": "Tiriolo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -236148,62 +235237,6 @@
    ],
    "luoghi": {
     "nascita": "Nus"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q109279246",
-   "nome": "Giuseppe Fimognari",
-   "nascita": "1932-11-01",
-   "prec_nascita": "giorno",
-   "morte": "2024-01-05",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Fimognari%20VIII.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Giuseppe_Fimognari",
-   "mandati": [
-    "VIII",
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "beniamino fimognari giuseppe",
-   "dal_senato": true,
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "301123",
-   "genere": "m",
-   "elezioni": {
-    "VIII": [
-     "S",
-     "Calabria"
-    ],
-    "IX": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "9:986",
-   "studi": "Medico",
-   "gruppi": [
-    [
-     "VIII",
-     "S",
-     "DC",
-     "1979-06-20",
-     "1983-07-11"
-    ],
-    [
-     "IX",
-     "S",
-     "DC",
-     "1983-07-19",
-     "1987-07-01"
-    ]
-   ],
-   "luoghi": {
-    "morte": "Locri",
-    "nascita": "Gerace"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -237705,66 +236738,9 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Vito al Tagliamento",
-    "morte": "Palestrina"
+    "morte": "Palestrina",
+    "nascita": "San Vito al Tagliamento"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S7251",
-   "nome": "Giuseppe Garoli",
-   "nascita": "1926-04-15",
-   "prec_nascita": "giorno",
-   "morte": "1985-01-18",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VI",
-    "VII"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "garoli giuseppe",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Funzionario di partito",
-   "luoghi": {
-    "nascita": "Cremona"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "304113",
-   "elezioni": {
-    "VI": [
-     "S",
-     "Lombardia"
-    ],
-    "VII": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "7:7251",
-   "gruppi": [
-    [
-     "VI",
-     "S",
-     "PCI",
-     "1972-05-25",
-     "1976-07-04"
-    ],
-    [
-     "VII",
-     "S",
-     "PCI",
-     "1976-07-05",
-     "1979-06-19"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -238810,92 +237786,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S6762",
-   "nome": "Giuseppe Grossi",
-   "nascita": "1920-09-04",
-   "prec_nascita": "giorno",
-   "morte": "2007-01-27",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "giuseppe grossi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Libero professionista",
-   "luoghi": {
-    "nascita": "Soncino"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PSI",
-   "anagrafe_camera": "304116",
-   "elezioni": {
-    "VI": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "6:6762",
-   "gruppi": [
-    [
-     "VI",
-     "S",
-     "PSI",
-     "1972-05-25",
-     "1976-07-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q16560825",
-   "nome": "Giuseppe Guarascio",
-   "nascita": "1928-10-07",
-   "prec_nascita": "giorno",
-   "morte": "2013-02-17",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Giuseppe%20Guarascio%20IX.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Giuseppe_Guarascio",
-   "mandati": [
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "giuseppe guarascio paolo",
-   "dal_senato": true,
-   "gruppo_eletto": "PCI",
-   "elezioni": {
-    "IX": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "9:1214",
-   "gruppi": [
-    [
-     "IX",
-     "S",
-     "PCI",
-     "1983-07-19",
-     "1987-07-01"
-    ]
-   ],
-   "luoghi": {
-    "morte": "Catanzaro",
-    "nascita": "Cotronei"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q3770734",
    "nome": "Giuseppe Guarino",
    "nascita": "1922-11-15",
@@ -239168,7 +238058,6 @@
    "chiave_senato": "giuseppe iannone",
    "dal_senato": true,
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301257",
    "genere": "m",
    "elezioni": {
@@ -239928,8 +238817,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Sambiase",
-    "morte": "Lamezia Terme"
+    "morte": "Lamezia Terme",
+    "nascita": "Sambiase"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -240429,6 +239318,9 @@
      3990
     ]
    ],
+   "luoghi": {
+    "nascita": "Caltagirone"
+   },
    "stato": "vivente",
    "non_eletto": false,
    "hall_of_fame": false
@@ -245290,8 +244182,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Cattolica",
-    "nascita": "Montelabbate"
+    "nascita": "Montelabbate",
+    "morte": "Cattolica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -245865,8 +244757,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Tortona",
-    "sepoltura": "cimitero del Verano"
+    "sepoltura": "cimitero del Verano",
+    "nascita": "Tortona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -245964,7 +244856,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Briaglia"
+    "nascita": "Briaglia",
+    "morte": "Briaglia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -246557,8 +245450,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Spello",
-    "morte": "Foligno"
+    "morte": "Foligno",
+    "nascita": "Spello"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -247021,8 +245914,8 @@
     ]
    },
    "luoghi": {
-    "nascita": "Catania",
     "morte": "Palermo",
+    "nascita": "Catania",
     "sepoltura": "cimitero monumentale di Catania"
    },
    "stato": "deceduto",
@@ -248735,7 +247628,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "giuseppe terragni",
    "id_camera": "12550",
    "nascita_camera": "1902-03-18",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -250461,7 +249353,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "giuseppe vignola",
    "id_camera": "22180",
    "nascita_camera": "1925-05-29",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
@@ -250560,7 +249451,6 @@
    ],
    "chiave_senato": "giuseppe vignolo",
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301049",
    "genere": "m",
    "elezioni": {
@@ -250790,7 +249680,6 @@
    ],
    "chiave_senato": "giuseppe vitale",
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301312",
    "genere": "m",
    "elezioni": {
@@ -251769,8 +250658,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Pieve Porto Morone",
-    "morte": "Cinisello Balsamo"
+    "morte": "Cinisello Balsamo",
+    "nascita": "Pieve Porto Morone"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -252334,8 +251223,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Como",
-    "nascita": "Trieste"
+    "nascita": "Trieste",
+    "morte": "Como"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -253565,8 +252454,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Fermo",
-    "morte": "Ascoli Piceno"
+    "morte": "Ascoli Piceno",
+    "nascita": "Fermo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -258805,6 +257694,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Vigevano",
     "nascita": "Tromello"
    },
    "stato": "deceduto",
@@ -259270,6 +258160,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Mese",
     "nascita": "Legnano"
    },
    "stato": "deceduto",
@@ -260407,8 +259298,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Santa Valburga",
-    "morte": "Rio di Pusteria"
+    "morte": "Rio di Pusteria",
+    "nascita": "Santa Valburga"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -260651,9 +259542,9 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Tivoli",
     "morte": "Rocca di Papa",
-    "sepoltura": "Rocca di Papa"
+    "sepoltura": "Rocca di Papa",
+    "nascita": "Tivoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -261000,75 +259891,6 @@
     "nascita": "Bagheria",
     "morte": "Bagheria"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S7319",
-   "nome": "Ignazio Petrone",
-   "nascita": "1915-08-08",
-   "prec_nascita": "giorno",
-   "morte": "1981-01-08",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV",
-    "V",
-    "VI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "ignazio petrone",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Pignola"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "300947",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Basilicata"
-    ],
-    "V": [
-     "S",
-     "Basilicata"
-    ],
-    "VI": [
-     "S",
-     "Basilicata"
-    ]
-   },
-   "scheda_senato": "6:7319",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PCI",
-     "1963-05-16",
-     "1968-06-04"
-    ],
-    [
-     "V",
-     "S",
-     "PCI",
-     "1968-06-05",
-     "1972-05-24"
-    ],
-    [
-     "VI",
-     "S",
-     "PCI",
-     "1972-05-25",
-     "1976-07-04"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -261570,7 +260392,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "barontini ilio",
    "id_camera": "27220",
    "nascita_camera": "1890-09-28",
    "gruppo_eletto": "COMUNISTA",
@@ -261601,8 +260422,8 @@
    ],
    "treccani": "ilio-barontini_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Scandicci",
-    "nascita": "Cecina"
+    "nascita": "Cecina",
+    "morte": "Scandicci"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -262138,7 +260959,6 @@
    "id_camera": "8750",
    "nascita_camera": "1913-11-09",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "8750",
    "genere": "m",
    "studi": "Laurea in scienze agrarie; funzionario pubblico",
@@ -262193,6 +261013,9 @@
      25015
     ]
    ],
+   "luoghi": {
+    "nascita": "Tuglie"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -262716,63 +261539,6 @@
     "nascita": "San Vito al Tagliamento"
    },
    "stato": "vivente",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6896",
-   "nome": "Ismer Piva",
-   "nascita": "1921-01-25",
-   "prec_nascita": "giorno",
-   "morte": "1995-01-09",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "V",
-    "VI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "ismer piva",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Impiegato",
-   "luoghi": {
-    "nascita": "Ferrara"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "301033",
-   "elezioni": {
-    "V": [
-     "S",
-     "Emilia Romagna"
-    ],
-    "VI": [
-     "S",
-     "Emilia Romagna"
-    ]
-   },
-   "scheda_senato": "6:6896",
-   "gruppi": [
-    [
-     "V",
-     "S",
-     "PCI",
-     "1968-06-05",
-     "1972-05-24"
-    ],
-    [
-     "VI",
-     "S",
-     "PCI",
-     "1972-05-25",
-     "1976-07-04"
-    ]
-   ],
-   "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
   },
@@ -265922,6 +264688,7 @@
     }
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Tivoli"
    },
    "stato": "deceduto",
@@ -268628,7 +267395,6 @@
    ],
    "chiave_senato": "leonardo melandri",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301268",
    "genere": "m",
    "elezioni": {
@@ -269242,7 +268008,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Mantova"
+    "nascita": "Mantova",
+    "morte": "Mantova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -271991,8 +270758,8 @@
    ],
    "treccani": "lionello-puppi",
    "luoghi": {
-    "morte": "Treviso",
-    "nascita": "Belluno"
+    "nascita": "Belluno",
+    "morte": "Treviso"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -272356,8 +271123,8 @@
    ],
    "treccani": "livio-paladin_(Dizionario-Biografico)",
    "luoghi": {
-    "nascita": "Trieste",
-    "morte": "Padova"
+    "morte": "Padova",
+    "nascita": "Trieste"
    },
    "stato": "deceduto",
    "non_eletto": true,
@@ -272772,7 +271539,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "lodovico montini",
    "id_camera": "19350",
    "nascita_camera": "1896-05-08",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -273545,7 +272311,7 @@
    "nome": "Lorenzo Menichino",
    "nascita": "1923-08-25",
    "prec_nascita": "giorno",
-   "morte": "1989-10-23",
+   "morte": "1989-10-13",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Lorenzo%20Menichino%20VI.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Lorenzo_Menichino",
@@ -273561,7 +272327,6 @@
    "id_camera": "3990",
    "nascita_camera": "1923-08-25",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "3990",
    "genere": "m",
    "studi": "Licenza media superiore; funzionario di partito",
@@ -273983,7 +272748,6 @@
    "partiti": [
     "Partito Radicale"
    ],
-   "chiave_senato": "lievers lorenzo strik",
    "gruppo_eletto": "Fed. Eur. Ec.",
    "registro_muto": "Senato",
    "anagrafe_camera": "38970",
@@ -274923,6 +273687,9 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Lomaso"
+   },
    "stato": "vivente",
    "non_eletto": false,
    "hall_of_fame": false
@@ -277584,13 +276351,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1992-04-30",
-     "a": "1994-04-14"
+     "da": "1987-07-09",
+     "a": "1992-04-22"
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1987-07-09",
-     "a": "1992-04-22"
+     "da": "1992-04-30",
+     "a": "1994-04-14"
     },
     {
      "carica": "Presidente della Commissione Parlamentare d'Inchiesta sulle Condizioni di Lavoro nelle Aziende",
@@ -277690,8 +276457,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Gambettola"
+    "nascita": "Gambettola",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -277781,7 +276548,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Alessandria"
+    "nascita": "Alessandria",
+    "morte": "Valenza"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -278744,14 +277512,14 @@
      "a": "1994-03-23"
     },
     {
-     "carica": "Vicepresidente della Camera",
-     "da": "1994-04-21",
-     "a": "1996-05-08"
-    },
-    {
      "carica": "Presidente della Camera",
      "da": "1996-05-15",
      "a": "2001-05-29"
+    },
+    {
+     "carica": "Vicepresidente della Camera",
+     "da": "1994-04-21",
+     "a": "1996-05-08"
     },
     {
      "carica": "Presidente della I Commissione Affari Costituzionali",
@@ -279457,6 +278225,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Firenze"
    },
    "stato": "deceduto",
@@ -280579,51 +279348,6 @@
     "nascita": "Scafati",
     "morte": "Scafati"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9655",
-   "nome": "Luigi Alberto Gigliotti",
-   "nascita": "1897-01-24",
-   "prec_nascita": "giorno",
-   "morte": "1981-12-30",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "alberto gigliotti luigi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Decollatura"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "301067",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Lazio"
-    ]
-   },
-   "scheda_senato": "4:9655",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PCI",
-     "1963-05-16",
-     "1968-06-04"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -283104,8 +281828,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Pisa",
-    "nascita": "Pomarance"
+    "nascita": "Pomarance",
+    "morte": "Pisa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -283202,13 +281926,13 @@
     },
     {
      "carica": "Questore del Senato",
-     "da": "1976-07-09",
-     "a": "1979-06-19"
+     "da": "1970-05-13",
+     "a": "1972-05-24"
     },
     {
      "carica": "Questore del Senato",
-     "da": "1970-05-13",
-     "a": "1972-05-24"
+     "da": "1976-07-09",
+     "a": "1979-06-19"
     }
    ],
    "elezioni": {
@@ -283899,13 +282623,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1979-06-26",
-     "a": "1980-11-08"
+     "da": "1976-07-09",
+     "a": "1979-06-19"
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1976-07-09",
-     "a": "1979-06-19"
+     "da": "1979-06-26",
+     "a": "1980-11-08"
     },
     {
      "carica": "Presidente della Commissione Parlamentare d'Inchiesta sul Fenomeno della \"mafia\"",
@@ -283997,7 +282721,6 @@
    "partiti": [
     "Partito Socialista Italiano"
    ],
-   "chiave_senato": "castagno luigi",
    "id_camera": "13710",
    "nascita_camera": "1893-07-11",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
@@ -284704,7 +283427,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Roma"
+    "nascita": "Roma",
+    "morte": "Fasano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -284741,53 +283465,9 @@
     ]
    },
    "luoghi": {
-    "nascita": "Arcade",
-    "morte": "San Pietro in Casale"
+    "morte": "San Pietro in Casale",
+    "nascita": "Arcade"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6673",
-   "nome": "Luigi Cortesi",
-   "nascita": "1932-03-18",
-   "prec_nascita": "giorno",
-   "morte": "2017-11-17",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "VIII"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "cortesi luigi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Operaio",
-   "luoghi": {
-    "nascita": "Pietrasanta"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "elezioni": {
-    "VIII": [
-     "S",
-     "Toscana"
-    ]
-   },
-   "scheda_senato": "8:6673",
-   "gruppi": [
-    [
-     "VIII",
-     "S",
-     "PCI",
-     "1982-10-21",
-     "1983-07-11"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -285993,8 +284673,8 @@
    "treccani": "luigi-einaudi_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Carrù",
-    "sepoltura": "Dogliani"
+    "sepoltura": "Dogliani",
+    "nascita": "Carrù"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -286092,7 +284772,6 @@
    "id_camera": "25820",
    "nascita_camera": "1877-02-08",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "25820",
    "genere": "m",
    "studi": "Impiegato",
@@ -288433,51 +287112,6 @@
     "nascita": "Padova",
     "morte": "Padova"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6767",
-   "nome": "Luigi Gullo",
-   "nascita": "1917-03-09",
-   "prec_nascita": "giorno",
-   "morte": "1998-09-26",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "gullo luigi",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato, docente universitario",
-   "luoghi": {
-    "nascita": "Cosenza"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "303963",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "4:6767",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "PCI",
-     "1963-05-16",
-     "1968-06-04"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -290916,8 +289550,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "San Pietro Apostolo",
-    "nascita": "San Pietro Apostolo"
+    "nascita": "San Pietro Apostolo",
+    "morte": "San Pietro Apostolo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -291747,8 +290381,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Santa Teresa di Riva",
-    "nascita": "Francavilla di Sicilia"
+    "nascita": "Francavilla di Sicilia",
+    "morte": "Santa Teresa di Riva"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -293080,7 +291714,6 @@
    "id_camera": "20100",
    "nascita_camera": "1927-10-11",
    "gruppo_eletto": "COMUNISTA",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "20100",
    "genere": "m",
    "studi": "Operaio tornitore",
@@ -293134,6 +291767,9 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Piacenza"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -293446,57 +292082,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "Q3840256",
-   "nome": "Luigi Vinci",
-   "nascita": "1939-05-29",
-   "prec_nascita": "giorno",
-   "morte": null,
-   "prec_morte": null,
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Luigi%20Vinci%20datisenato.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Luigi_Vinci",
-   "mandati": [
-    "XI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "luigi vinci",
-   "dal_senato": true,
-   "gruppo_eletto": "Rif.Com.",
-   "registro_muto": "Senato",
-   "anagrafe_camera": "200972",
-   "genere": "m",
-   "elezioni": {
-    "XI": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "11:2499",
-   "studi": "Ricercatore",
-   "gruppi": [
-    [
-     "XI",
-     "S",
-     "RIF.COM.",
-     "1992-04-27",
-     "1992-05-12"
-    ],
-    [
-     "XI",
-     "S",
-     "RIF.COM.",
-     "1992-05-12",
-     "1994-04-14"
-    ]
-   ],
-   "luoghi": {
-    "nascita": "Roma"
-   },
-   "stato": "vivente",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q110819816",
    "nome": "Luigi Zanoni",
    "nascita": "1898-04-30",
@@ -293504,7 +292089,7 @@
    "morte": "1958-04-20",
    "prec_morte": "giorno",
    "foto": null,
-   "wikipedia": null,
+   "wikipedia": "https://it.wikipedia.org/wiki/Luigi_Zanoni",
    "mandati": [
     "II"
    ],
@@ -293515,7 +292100,6 @@
    "id_camera": "13810",
    "nascita_camera": "1898-04-30",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "13810",
    "genere": "m",
    "studi": "Agricoltore",
@@ -293550,6 +292134,10 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Paese",
+    "morte": "Paese"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -294771,8 +293359,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Saluzzo",
-    "morte": "Caraglio"
+    "morte": "Caraglio",
+    "nascita": "Saluzzo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -295512,6 +294100,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Recanati"
    },
    "stato": "deceduto",
@@ -297393,7 +295982,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cassano Magnago"
+    "nascita": "Cassano Magnago",
+    "morte": "Cassano Magnago"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -298902,7 +297492,7 @@
    "id_camera": "14590",
    "nascita_camera": "1938-08-13",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "14590",
    "genere": "f",
    "studi": "Laurea in lettere; insegnante",
@@ -298938,6 +297528,7 @@
     "cofirmate": 37
    },
    "luoghi": {
+    "morte": "Bari",
     "nascita": "Canosa di Puglia"
    },
    "stato": "deceduto",
@@ -300278,8 +298869,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Catanzaro",
-    "morte": "Perugia"
+    "morte": "Perugia",
+    "nascita": "Catanzaro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -301977,6 +300568,7 @@
    "id_camera": "33700",
    "nascita_camera": "1943-03-31",
    "gruppo_eletto": "LEGA NORD",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "33700",
    "genere": "f",
    "studi": "Laurea in pedagogia; insegnante",
@@ -302019,7 +300611,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Padova"
+    "nascita": "Padova",
+    "morte": "Padova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -303040,8 +301633,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Terni",
-    "nascita": "Porano"
+    "nascita": "Porano",
+    "morte": "Terni"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -305782,7 +304375,6 @@
    ],
    "chiave_senato": "cheri mario",
    "gruppo_eletto": "PCI",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "301104",
    "genere": "m",
    "elezioni": {
@@ -306034,6 +304626,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Telese Terme"
    },
    "stato": "deceduto",
@@ -306798,6 +305391,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Santorso",
     "nascita": "Arsiero"
    },
    "stato": "deceduto",
@@ -307185,7 +305779,6 @@
     "deputato della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "dosi mario",
    "id_camera": "18690",
    "nascita_camera": "1903-10-16",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -307372,8 +305965,8 @@
    ],
    "treccani": "mario-fabiani_(Dizionario-Biografico)",
    "luoghi": {
-    "nascita": "Empoli",
     "morte": "Firenze",
+    "nascita": "Empoli",
     "sepoltura": "cimitero di Trespiano"
    },
    "stato": "deceduto",
@@ -307870,7 +306463,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "fioret mario",
    "id_camera": "2580",
    "nascita_camera": "1930-03-12",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -308163,8 +306755,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gallipoli",
-    "morte": "Lecce"
+    "morte": "Lecce",
+    "nascita": "Gallipoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -308255,7 +306847,7 @@
    "nome": "Mario Garbi",
    "nascita": "1930-02-10",
    "prec_nascita": "giorno",
-   "morte": "2018-03-02",
+   "morte": "2018-03-03",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Mario%20Garbi.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Mario_Garbi",
@@ -308272,7 +306864,6 @@
    "id_camera": "2790",
    "nascita_camera": "1930-02-10",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "2790",
    "genere": "m",
    "studi": "Operaio",
@@ -308981,7 +307572,6 @@
    "id_camera": "13730",
    "nascita_camera": "1892-01-11",
    "gruppo_eletto": "MOVIMENTO SOCIALE ITALIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "13730",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -309121,7 +307711,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Locri"
+    "nascita": "Locri",
+    "morte": "Locri"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -309146,7 +307737,6 @@
    "id_camera": "26700",
    "nascita_camera": "1901-08-08",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "26700",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -310432,8 +309022,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Tortolì",
-    "morte": "Nuoro"
+    "morte": "Nuoro",
+    "nascita": "Tortolì"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -310870,7 +309460,6 @@
    "id_camera": "12720",
    "nascita_camera": "1910-08-15",
    "gruppo_eletto": "PARTITO MONARCHICO POPOLARE",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "12720",
    "genere": "m",
    "studi": "Imprenditore edile",
@@ -311153,6 +309742,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Cagliari",
     "nascita": "Borore"
    },
    "stato": "deceduto",
@@ -312382,7 +310972,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Spilamberto"
+    "nascita": "Spilamberto",
+    "morte": "Cona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -316577,7 +315168,7 @@
    ],
    "luoghi": {
     "morte": "Rieti",
-    "nascita": "Concerviano"
+    "nascita": "Cenciara"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -316978,7 +315569,7 @@
    "chiave_senato": "baldini massimo",
    "dal_senato": true,
    "gruppo_eletto": "PSI",
-   "fonte_morte": "Senato",
+   "registro_muto": "Senato",
    "anagrafe_camera": "200040",
    "genere": "m",
    "incarichi_governo": [
@@ -317020,7 +315611,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Viareggio"
+    "nascita": "Viareggio",
+    "morte": "Forte dei Marmi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -320187,8 +318779,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Pieve di Coriano",
-    "nascita": "Poggio Rusco"
+    "nascita": "Poggio Rusco",
+    "morte": "Pieve di Coriano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -320326,6 +318918,9 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Como"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -322960,8 +321555,8 @@
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1948-05-08",
-     "a": "1953-06-24"
+     "da": "1953-06-25",
+     "a": "1958-06-11"
     },
     {
      "carica": "Vicepresidente del Senato",
@@ -322970,8 +321565,8 @@
     },
     {
      "carica": "Vicepresidente del Senato",
-     "da": "1953-06-25",
-     "a": "1958-06-11"
+     "da": "1948-05-08",
+     "a": "1953-06-24"
     },
     {
      "carica": "Presidente del Gruppo Comunista",
@@ -323259,6 +321854,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Massa",
     "nascita": "Carrara"
    },
    "stato": "deceduto",
@@ -326788,8 +325384,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Frigento",
-    "nascita": "Frigento"
+    "nascita": "Frigento",
+    "morte": "Frigento"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -327420,7 +326016,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Potenza"
+    "nascita": "Potenza",
+    "morte": "Trecchina"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -327451,7 +326048,6 @@
    "nascita_camera": "1926-10-09",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
    "registro_muto": "Camera dei deputati",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "19230",
    "genere": "m",
    "studi": "Licenza media superiore; funzionario di partito",
@@ -327507,8 +326103,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "San Pietro",
-    "morte": "Gorizia"
+    "morte": "Gorizia",
+    "nascita": "San Pietro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -327818,6 +326414,7 @@
    ],
    "chiave_senato": "michele pinto",
    "gruppo_eletto": "DC",
+   "registro_muto": "Senato",
    "anagrafe_camera": "200752",
    "genere": "m",
    "incarichi_governo": [
@@ -331199,7 +329796,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Offanengo"
+    "nascita": "Offanengo",
+    "morte": "Offanengo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -331396,7 +329994,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Pozzallo"
+    "nascita": "Pozzallo",
+    "morte": "Pozzallo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -331531,6 +330130,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Cuneo",
     "nascita": "Ceva"
    },
    "stato": "deceduto",
@@ -331662,7 +330262,6 @@
    "id_camera": "8590",
    "nascita_camera": "1895-10-19",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "8590",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -332477,8 +331076,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Raiano",
-    "morte": "Sora"
+    "morte": "Sora",
+    "nascita": "Raiano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -333327,8 +331926,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Carpineti",
-    "morte": "Albinea"
+    "morte": "Albinea",
+    "nascita": "Carpineti"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -333634,8 +332233,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Gorizia",
-    "nascita": "Duino-Aurisina"
+    "nascita": "Duino-Aurisina",
+    "morte": "Gorizia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -335010,6 +333609,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Potenza",
     "nascita": "Pisticci"
    },
    "stato": "deceduto",
@@ -335276,51 +333876,6 @@
    "luoghi": {
     "nascita": "Torre Annunziata"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S707",
-   "nome": "Nicola Costanzo",
-   "nascita": "1928-09-12",
-   "prec_nascita": "giorno",
-   "morte": "1996-08-24",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "costanzo nicola",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Frattamaggiore"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "MSI - DN",
-   "anagrafe_camera": "301108",
-   "elezioni": {
-    "IX": [
-     "S",
-     "Campania"
-    ]
-   },
-   "scheda_senato": "9:707",
-   "gruppi": [
-    [
-     "IX",
-     "S",
-     "MSI - DN",
-     "1986-03-26",
-     "1987-07-01"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -336008,6 +334563,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Napoli",
     "nascita": "Vallo della Lucania"
    },
    "stato": "deceduto",
@@ -336842,7 +335398,6 @@
    ],
    "chiave_senato": "nacucchi nicola",
    "gruppo_eletto": "Misto",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300842",
    "genere": "m",
    "elezioni": {
@@ -337911,6 +336466,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Potenza",
     "nascita": "Rivello"
    },
    "stato": "deceduto",
@@ -340747,8 +339303,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Verolanuova",
-    "nascita": "Verolanuova"
+    "nascita": "Verolanuova",
+    "morte": "Verolanuova"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -343134,51 +341690,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S7195",
-   "nome": "Oreste Catalano",
-   "nascita": "1919-12-01",
-   "prec_nascita": "giorno",
-   "morte": "1984-03-10",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "V"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "catalano oreste",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Impiegato",
-   "luoghi": {
-    "nascita": "Scafati"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "301002",
-   "elezioni": {
-    "V": [
-     "S",
-     "Campania"
-    ]
-   },
-   "scheda_senato": "5:7195",
-   "gruppi": [
-    [
-     "V",
-     "S",
-     "PCI",
-     "1970-01-29",
-     "1972-05-24"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q87333972",
    "nome": "Oreste Ferrari",
    "nascita": "1890-05-05",
@@ -343196,8 +341707,8 @@
    "partiti": [],
    "treccani": "oreste-ferrari_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Bellinzona",
-    "nascita": "Locca"
+    "nascita": "Locca",
+    "morte": "Bellinzona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -344139,7 +342650,6 @@
    "id_camera": "9820",
    "nascita_camera": "1892-04-23",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "9820",
    "genere": "m",
    "studi": "Laurea in lettere; insegnante",
@@ -345401,8 +343911,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Firenze",
-    "morte": "Catania"
+    "morte": "Catania",
+    "nascita": "Firenze"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -349941,6 +348451,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Modena",
     "nascita": "Castelfranco Emilia"
    },
    "stato": "deceduto",
@@ -351277,7 +349788,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "guerrini paolo",
    "id_camera": "15700",
    "nascita_camera": "1939-01-11",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
@@ -351879,6 +350389,9 @@
      4983
     ]
    ],
+   "luoghi": {
+    "nascita": "Vittoria"
+   },
    "stato": "vivente",
    "non_eletto": false,
    "hall_of_fame": false
@@ -353796,7 +352309,6 @@
    "partiti": [],
    "chiave_senato": "clemente pasquale",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300828",
    "genere": "m",
    "elezioni": {
@@ -354569,7 +353081,6 @@
     "deputato della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "lops pasquale",
    "id_camera": "23740",
    "nascita_camera": "1927-06-01",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
@@ -354736,8 +353247,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Castelnovo ne' Monti",
-    "nascita": "Vetto"
+    "nascita": "Vetto",
+    "morte": "Castelnovo ne' Monti"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -354978,7 +353489,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "pasquale perugini",
    "id_camera": "24200",
    "nascita_camera": "1926-07-05",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
@@ -357621,6 +356131,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Mestre",
     "nascita": "Lido di Venezia"
    },
    "stato": "deceduto",
@@ -358023,7 +356534,7 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Busto Arsizio"
+    "nascita": "Sacconago"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -359058,8 +357569,8 @@
    "partiti": [],
    "treccani": "pietro-bottoni_(Dizionario-Biografico)",
    "luoghi": {
-    "morte": "Milano",
-    "nascita": "Milano"
+    "nascita": "Milano",
+    "morte": "Milano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -360609,8 +359120,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Serravalle Scrivia",
-    "nascita": "Tortona"
+    "nascita": "Tortona",
+    "morte": "Serravalle Scrivia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -362868,8 +361379,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1952-07-01",
-     "a": "1953-06-24"
+     "da": "1951-07-10",
+     "a": "1952-06-30"
+    },
+    {
+     "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
+     "da": "1950-01-27",
+     "a": "1950-06-30"
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
@@ -362878,13 +361394,8 @@
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1951-07-10",
-     "a": "1952-06-30"
-    },
-    {
-     "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
-     "da": "1950-01-27",
-     "a": "1950-06-30"
+     "da": "1952-07-01",
+     "a": "1953-06-24"
     },
     {
      "carica": "Presidente della IX Commissione Agricoltura e Foreste - Alimentazione",
@@ -363035,8 +361546,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Cigliano",
-    "morte": "Biella"
+    "morte": "Biella",
+    "nascita": "Cigliano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -364572,8 +363083,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Putignano",
-    "morte": "Ischia"
+    "morte": "Ischia",
+    "nascita": "Putignano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -365415,8 +363926,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Tempio Pausania",
-    "morte": "Sassari"
+    "morte": "Sassari",
+    "nascita": "Tempio Pausania"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -365603,7 +364114,6 @@
     "deputato della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "pietro pirolo",
    "id_camera": "4710",
    "nascita_camera": "1921-11-19",
    "gruppo_eletto": "MOVIMENTO SOCIALE ITALIANO - DESTRA NAZIONALE",
@@ -365695,6 +364205,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Aversa"
    },
    "stato": "deceduto",
@@ -365803,7 +364314,6 @@
    "partiti": [
     "Partito Repubblicano Italiano"
    ],
-   "chiave_senato": "pietro pitrone",
    "gruppo_eletto": "Misto",
    "anagrafe_camera": "301404",
    "genere": "m",
@@ -366317,7 +364827,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Udine"
+    "nascita": "Udine",
+    "morte": "Selvazzano Dentro"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -366505,8 +365016,8 @@
    "treccani": "pietro-secchia_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
-    "nascita": "Occhieppo Superiore",
-    "sepoltura": "cimitero del Verano"
+    "sepoltura": "cimitero del Verano",
+    "nascita": "Occhieppo Superiore"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -366663,7 +365174,7 @@
    "id_camera": "24760",
    "nascita_camera": "1929-06-16",
    "gruppo_eletto": "DEMOCRAZIA CRISTIANA",
-   "fonte_morte": "Camera dei deputati",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "24760",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; impiegato",
@@ -366736,6 +365247,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Sassari",
     "nascita": "Benetutti"
    },
    "stato": "deceduto",
@@ -367026,7 +365538,6 @@
    "id_camera": "10720",
    "nascita_camera": "1914-12-10",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "10720",
    "genere": "m",
    "studi": "Agricoltore",
@@ -367089,6 +365600,9 @@
      10765
     ]
    ],
+   "luoghi": {
+    "nascita": "San Giorgio di Lomellina"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -367253,7 +365767,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "ludovico pietro vergani",
    "aggancio": "data di nascita",
    "id_camera": "11500",
    "nascita_camera": "1907-10-14",
@@ -367266,32 +365779,9 @@
     "V": [
      "C",
      "Milano"
-    ],
-    "III": [
-     "S",
-     "Lombardia"
-    ],
-    "IV": [
-     "S",
-     "Lombardia"
     ]
    },
-   "scheda_senato": "4:9623",
    "gruppi": [
-    [
-     "III",
-     "S",
-     "PCI",
-     "1958-06-12",
-     "1963-05-15"
-    ],
-    [
-     "IV",
-     "S",
-     "PCI",
-     "1963-05-16",
-     "1968-06-04"
-    ],
     [
      "V",
      "C",
@@ -369060,51 +367550,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S7223",
-   "nome": "Primo Guarnieri",
-   "nascita": "1914-07-04",
-   "prec_nascita": "giorno",
-   "morte": "1982-05-07",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IV"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "guarnieri primo",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Direttore didattico",
-   "luoghi": {
-    "nascita": "Adria"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "304489",
-   "elezioni": {
-    "IV": [
-     "S",
-     "Veneto"
-    ]
-   },
-   "scheda_senato": "4:7223",
-   "gruppi": [
-    [
-     "IV",
-     "S",
-     "DC",
-     "1967-01-19",
-     "1968-06-04"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q18420306",
    "nome": "Primo Lucchesi",
    "nascita": "1912-06-02",
@@ -369571,8 +368016,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bassano del Grappa",
-    "nascita": "Crespadoro"
+    "nascita": "Crespadoro",
+    "morte": "Bassano del Grappa"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -369878,8 +368323,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Viterbo",
-    "morte": "Viterbo"
+    "morte": "Viterbo",
+    "nascita": "Viterbo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -370042,7 +368487,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "quinto tosatti",
    "gruppo_eletto": "DC",
    "anagrafe_camera": "303411",
    "genere": "m",
@@ -370910,6 +369354,7 @@
    "id_camera": "15250",
    "nascita_camera": "1936-09-08",
    "gruppo_eletto": "PARTITO LIBERALE ITALIANO",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "15250",
    "genere": "m",
    "studi": "Laurea in giurisprudenza e scienze politiche; avvocato, giornalista",
@@ -371025,13 +369470,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Presidente della IV Commissione Difesa",
-     "da": "1991-01-16",
-     "a": "1991-10-15"
+     "da": "1991-10-16",
+     "a": "1992-04-22"
     },
     {
      "carica": "Presidente della IV Commissione Difesa",
-     "da": "1991-10-16",
-     "a": "1992-04-22"
+     "da": "1991-01-16",
+     "a": "1991-10-15"
     },
     {
      "carica": "Presidente del Gruppo Federalisti e Liberaldemocratici",
@@ -372326,7 +370771,6 @@
    "partiti": [
     "Partito Nazionale Monarchico"
    ],
-   "chiave_senato": "guariglia raffaele",
    "gruppo_eletto": "PNM",
    "anagrafe_camera": "300836",
    "genere": "m",
@@ -372514,7 +370958,7 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Stio"
+    "nascita": "Gorga"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -372886,7 +371330,6 @@
    ],
    "chiave_senato": "ottani raffaele",
    "gruppo_eletto": "DC",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300800",
    "genere": "m",
    "elezioni": {
@@ -373849,7 +372292,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Sorrento"
+    "nascita": "Sorrento",
+    "morte": "Piano di Sorrento"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -375256,8 +373700,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Lanusei",
-    "morte": "Sassari"
+    "morte": "Sassari",
+    "nascita": "Lanusei"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -376438,6 +374882,9 @@
      false
     ]
    ],
+   "luoghi": {
+    "nascita": "Antignano"
+   },
    "stato": "vivente",
    "non_eletto": false,
    "hall_of_fame": false
@@ -376716,7 +375163,6 @@
    "partiti": [
     "Partito Comunista Italiano"
    ],
-   "chiave_senato": "remo scappini",
    "id_camera": "19950",
    "nascita_camera": "1908-02-01",
    "gruppo_eletto": "COMUNISTA",
@@ -377019,7 +375465,8 @@
     "cofirmate": 15
    },
    "luoghi": {
-    "nascita": "Ferrara"
+    "nascita": "Ferrara",
+    "morte": "Ferrara"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -377116,7 +375563,6 @@
    "id_camera": "22590",
    "nascita_camera": "1918-08-17",
    "gruppo_eletto": "MOVIMENTO SOCIALE ITALIANO - DESTRA NAZIONALE",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "22590",
    "genere": "m",
    "studi": "Licenza media superiore; ragioniere",
@@ -378549,7 +376995,6 @@
    "partiti": [],
    "chiave_senato": "chabod renato",
    "gruppo_eletto": "Misto",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300917",
    "genere": "m",
    "incarichi_parlamento": [
@@ -383021,8 +381466,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Stradella",
-    "nascita": "Canneto Pavese"
+    "nascita": "Canneto Pavese",
+    "morte": "Stradella"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -385022,10 +383467,10 @@
   {
    "qid": "Q110250326",
    "nome": "Rino Borin",
-   "nascita": "1914",
-   "prec_nascita": "anno",
-   "morte": "2005",
-   "prec_morte": "anno",
+   "nascita": "1914-10-10",
+   "prec_nascita": "giorno",
+   "morte": "2005-11-26",
+   "prec_morte": "giorno",
    "foto": null,
    "wikipedia": "https://it.wikipedia.org/wiki/Quirino_Borin",
    "mandati": [
@@ -385035,6 +383480,53 @@
     "deputato della Repubblica Italiana"
    ],
    "partiti": [],
+   "aggancio": "data di nascita",
+   "id_camera": "7060",
+   "nascita_camera": "1914-10-10",
+   "gruppo_eletto": "DEMOCRATICO CRISTIANO",
+   "anagrafe_camera": "7060",
+   "genere": "m",
+   "studi": "Laurea in lettere e filosofia; insegnante",
+   "foto_camera": "https://documenti.camera.it/apps/nuovosito/deputato/getFoto.asp?id=7060&legislatura=3",
+   "storia_camera": "quirino-borin-19141010",
+   "elezioni": {
+    "III": [
+     "C",
+     "Verona"
+    ]
+   },
+   "gruppi": [
+    [
+     "III",
+     "C",
+     "DC",
+     "1958-06-18",
+     "1963-05-15"
+    ]
+   ],
+   "proposte": {
+    "primo": 9,
+    "cofirmate": 37
+   },
+   "preferenze": [
+    [
+     "III",
+     "1958",
+     "VERONA-PADOVA-VICENZA-ROVIGO",
+     "DC",
+     27225,
+     true
+    ]
+   ],
+   "sconfitte": [
+    [
+     "IV",
+     "1963",
+     "VERONA-PADOVA-VICENZA-ROVIGO",
+     "DC",
+     17039
+    ]
+   ],
    "luoghi": {
     "nascita": "Bassano del Grappa",
     "morte": "Bassano del Grappa"
@@ -387342,51 +385834,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S1072",
-   "nome": "Roberto Galdieri",
-   "nascita": "1923-01-02",
-   "prec_nascita": "giorno",
-   "morte": "1986-03-24",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "galdieri roberto",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": null,
-   "luoghi": {
-    "nascita": "Napoli"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "MSI - DN",
-   "anagrafe_camera": "301130",
-   "elezioni": {
-    "IX": [
-     "S",
-     "Campania"
-    ]
-   },
-   "scheda_senato": "9:1072",
-   "gruppi": [
-    [
-     "IX",
-     "S",
-     "MSI - DN",
-     "1985-05-16",
-     "1986-03-24"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q24262905",
    "nome": "Roberto Giollo",
    "nascita": "1943-07-18",
@@ -388626,8 +387073,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Latina",
-    "nascita": "Ferrara"
+    "nascita": "Ferrara",
+    "morte": "Latina"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -389008,50 +387455,6 @@
    ],
    "luoghi": {
     "nascita": "Pontecchio Polesine"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q19588407",
-   "nome": "Roberto Romei",
-   "nascita": "1926-12-20",
-   "prec_nascita": "giorno",
-   "morte": "2013-12-05",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Roberto%20Romei.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Roberto_Romei_(politico)",
-   "mandati": [
-    "IX"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "roberto romei",
-   "dal_senato": true,
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "301292",
-   "genere": "m",
-   "elezioni": {
-    "IX": [
-     "S",
-     "Lombardia"
-    ]
-   },
-   "scheda_senato": "9:2067",
-   "studi": "Sindacalista o esponente di associazione",
-   "gruppi": [
-    [
-     "IX",
-     "S",
-     "DC",
-     "1983-07-19",
-     "1987-07-01"
-    ]
-   ],
-   "luoghi": {
-    "morte": "Roma",
-    "nascita": "Montevarchi"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -390973,7 +389376,6 @@
     "senatore della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "rodolfo salvagiani",
    "gruppo_eletto": "PCI",
    "anagrafe_camera": "303356",
    "genere": "m",
@@ -390995,8 +389397,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Ravenna",
-    "morte": "Ravenna"
+    "morte": "Ravenna",
+    "nascita": "Mezzano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -391504,14 +389906,14 @@
      "a": "1981-07-14"
     },
     {
-     "carica": "Presidente della IV Commissione Giustizia",
-     "da": "1985-09-25",
-     "a": "1987-07-01"
-    },
-    {
      "carica": "Presidente della I Commissione Affari Costituzionali - Organizzazione dello Stato - Regioni - Disciplina Generale del Rapporto del Pubblico Impiego",
      "da": "1981-07-15",
      "a": "1983-07-11"
+    },
+    {
+     "carica": "Presidente della IV Commissione Giustizia",
+     "da": "1985-09-25",
+     "a": "1987-07-01"
     },
     {
      "carica": "Presidente della IV Commissione Giustizia",
@@ -392610,8 +391012,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Schio",
-    "morte": "Schio"
+    "morte": "Schio",
+    "nascita": "Magrè"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -393491,6 +391893,7 @@
    "id_camera": "21620",
    "nascita_camera": "1935-03-31",
    "gruppo_eletto": "PARTITO COMUNISTA ITALIANO",
+   "registro_muto": "Camera dei deputati",
    "anagrafe_camera": "21620",
    "genere": "f",
    "studi": "Impiegata",
@@ -393526,6 +391929,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Dronero",
     "nascita": "Valgrana"
    },
    "stato": "deceduto",
@@ -394204,8 +392608,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Bagnara Calabra",
-    "morte": "Cetona"
+    "morte": "Cetona",
+    "nascita": "Bagnara Calabra"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -394728,8 +393132,8 @@
    ],
    "treccani": "ruggero-grieco_(Dizionario-Biografico)",
    "luoghi": {
-    "sepoltura": "cimitero del Verano",
     "nascita": "Foggia",
+    "sepoltura": "cimitero del Verano",
     "morte": "Massa Lombarda"
    },
    "stato": "deceduto",
@@ -395356,6 +393760,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Napoli",
     "nascita": "Somma Vesuviana"
    },
    "stato": "deceduto",
@@ -395971,6 +394376,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Sassari",
     "nascita": "Oristano"
    },
    "stato": "deceduto",
@@ -396796,51 +395202,6 @@
     "morte": "Casarano",
     "nascita": "Galatina"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S6695",
-   "nome": "Salvatore De Simone",
-   "nascita": "1914-04-20",
-   "prec_nascita": "giorno",
-   "morte": "1994-07-27",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "III"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "de salvatore simone",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Professore di lingua francese",
-   "luoghi": {
-    "nascita": "Rossano"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "PCI",
-   "anagrafe_camera": "304440",
-   "elezioni": {
-    "III": [
-     "S",
-     "Calabria"
-    ]
-   },
-   "scheda_senato": "3:6695",
-   "gruppi": [
-    [
-     "III",
-     "S",
-     "PCI",
-     "1961-02-01",
-     "1963-05-15"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -398898,7 +397259,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Vittoria"
+    "nascita": "Vittoria",
+    "morte": "Vittoria"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -399881,7 +398243,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "salvatore sica",
    "gruppo_eletto": "DC",
    "anagrafe_camera": "301183",
    "genere": "m",
@@ -401817,7 +400178,7 @@
    "nome": "Santi Savarino",
    "nascita": "1887-05-18",
    "prec_nascita": "giorno",
-   "morte": "1966-05-31",
+   "morte": "1966-05-20",
    "prec_morte": "giorno",
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Santi%20Savarino.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Santi_Savarino",
@@ -401832,7 +400193,6 @@
    ],
    "chiave_senato": "santi savarino",
    "gruppo_eletto": "Misto",
-   "fonte_morte": "Senato",
    "anagrafe_camera": "300851",
    "genere": "m",
    "elezioni": {
@@ -402637,7 +400997,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Gela"
+    "nascita": "Gela",
+    "morte": "San Cataldo"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -402726,8 +401087,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Firenze",
-    "nascita": "Seminara"
+    "nascita": "Seminara",
+    "morte": "Firenze"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -403894,7 +402255,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Savona"
+    "nascita": "Savona",
+    "morte": "Savona"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -409865,13 +408227,13 @@
    "incarichi_parlamento": [
     {
      "carica": "Questore del Senato",
-     "da": "1979-06-26",
-     "a": "1983-07-11"
+     "da": "1983-07-19",
+     "a": "1987-07-01"
     },
     {
      "carica": "Questore del Senato",
-     "da": "1983-07-19",
-     "a": "1987-07-01"
+     "da": "1979-06-26",
+     "a": "1983-07-11"
     }
    ],
    "scheda_senato": "9:1578",
@@ -414513,8 +412875,8 @@
    ],
    "luoghi": {
     "morte": "Roma",
-    "sepoltura": "cimitero del Verano",
-    "nascita": "Carunchio"
+    "nascita": "Carunchio",
+    "sepoltura": "cimitero del Verano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -415424,14 +413786,12 @@
    "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/TitoOroNobili.jpg",
    "wikipedia": "https://it.wikipedia.org/wiki/Tito_Oro_Nobili",
    "mandati": [
-    "Costituente",
-    "I"
+    "Costituente"
    ],
    "cariche": [
     "deputato dell'Assemblea Costituente della Repubblica Italiana"
    ],
    "partiti": [],
-   "chiave_senato": "nobili oro tito",
    "id_camera": "28260",
    "nascita_camera": "1882-03-23",
    "gruppo_eletto": "PARTITO SOCIALISTA ITALIANO",
@@ -415445,16 +413805,6 @@
      "Perugia"
     ]
    },
-   "scheda_senato": "1:9368",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "PSI",
-     "1948-05-08",
-     "1953-06-24"
-    ]
-   ],
    "treccani": "tito-oro-nobili_(Dizionario-Biografico)",
    "luoghi": {
     "morte": "Roma",
@@ -416964,7 +415314,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Monopoli"
+    "nascita": "Monopoli",
+    "morte": "Monopoli"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -419624,7 +417975,6 @@
    "id_camera": "7110",
    "nascita_camera": "1912-02-20",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "7110",
    "genere": "m",
    "studi": "Laurea in giurisprudenza; avvocato",
@@ -419919,6 +418269,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Erba"
    },
    "stato": "deceduto",
@@ -420235,8 +418586,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Trieste",
-    "morte": "Padova"
+    "morte": "Padova",
+    "nascita": "Trieste"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -422385,7 +420736,7 @@
    ],
    "luoghi": {
     "nascita": "Reggio Calabria",
-    "morte": "Viterbo"
+    "morte": "San Martino al Cimino"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -423046,8 +421397,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Grumo Nevano",
-    "morte": "Massa Lubrense"
+    "morte": "Massa Lubrense",
+    "nascita": "Grumo Nevano"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -425909,6 +424260,7 @@
     ]
    ],
    "luoghi": {
+    "morte": "Roma",
     "nascita": "Laconi"
    },
    "stato": "deceduto",
@@ -426558,8 +424910,8 @@
     "cofirmate": 125
    },
    "luoghi": {
-    "morte": "Matelica",
-    "nascita": "San Severino Marche"
+    "nascita": "San Severino Marche",
+    "morte": "Matelica"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -427810,51 +426162,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "S904",
-   "nome": "Vielmo Duo'",
-   "nascita": "1931-07-14",
-   "prec_nascita": "giorno",
-   "morte": "2020-12-08",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "X"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "duo vielmo",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato",
-   "luoghi": {
-    "nascita": "Badia Polesine"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "301358",
-   "elezioni": {
-    "X": [
-     "S",
-     "Veneto"
-    ]
-   },
-   "scheda_senato": "10:904",
-   "gruppi": [
-    [
-     "X",
-     "S",
-     "DC",
-     "1990-02-07",
-     "1992-04-22"
-    ]
-   ],
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q72850003",
    "nome": "Viller Manfredini",
    "nascita": "1947-02-15",
@@ -428631,8 +426938,8 @@
     ]
    ],
    "luoghi": {
-    "morte": "Bitritto",
-    "nascita": "Sannicandro di Bari"
+    "nascita": "Sannicandro di Bari",
+    "morte": "Bitritto"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -430630,50 +428937,6 @@
    "hall_of_fame": false
   },
   {
-   "qid": "Q15711032",
-   "nome": "Vincenzo Leggieri",
-   "nascita": "1924-01-17",
-   "prec_nascita": "giorno",
-   "morte": "2013-02-08",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": "https://it.wikipedia.org/wiki/Vincenzo_Leggieri",
-   "mandati": [
-    "VI"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "leggieri vincenzo",
-   "dal_senato": true,
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "301157",
-   "genere": "m",
-   "elezioni": {
-    "VI": [
-     "S",
-     "Basilicata"
-    ]
-   },
-   "scheda_senato": "6:6785",
-   "studi": "Medico",
-   "gruppi": [
-    [
-     "VI",
-     "S",
-     "DC",
-     "1972-05-25",
-     "1976-07-04"
-    ]
-   ],
-   "luoghi": {
-    "nascita": "Venosa",
-    "morte": "Venosa"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
    "qid": "Q18288584",
    "nome": "Vincenzo Madonia",
    "nascita": "1925-06-27",
@@ -431093,87 +429356,6 @@
     "morte": "Roma",
     "nascita": "Nicastro"
    },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "S9344",
-   "nome": "Vincenzo Menghi",
-   "nascita": "1888-02-06",
-   "prec_nascita": "giorno",
-   "morte": "1972-09-12",
-   "prec_morte": "giorno",
-   "foto": null,
-   "wikipedia": null,
-   "mandati": [
-    "I",
-    "II",
-    "III"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "menghi vincenzo",
-   "dal_senato": true,
-   "solo_registro": true,
-   "genere": "m",
-   "studi": "Avvocato, pubblicista",
-   "luoghi": {
-    "nascita": "Tivoli"
-   },
-   "fonte_morte": "Senato",
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "303337",
-   "incarichi_parlamento": [
-    {
-     "carica": "Presidente della 8ª Commissione Permanente (Agricoltura e Alimentazione)",
-     "da": "1953-07-28",
-     "a": "1958-06-11"
-    },
-    {
-     "carica": "Presidente della 8ª Commissione Permanente (Agricoltura e Alimentazione)",
-     "da": "1958-07-10",
-     "a": "1963-05-15"
-    }
-   ],
-   "elezioni": {
-    "I": [
-     "S",
-     "Lazio"
-    ],
-    "II": [
-     "S",
-     "Lazio"
-    ],
-    "III": [
-     "S",
-     "Lazio"
-    ]
-   },
-   "scheda_senato": "3:9344",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "DC",
-     "1948-05-08",
-     "1953-06-24"
-    ],
-    [
-     "II",
-     "S",
-     "DC",
-     "1953-06-25",
-     "1958-06-11"
-    ],
-    [
-     "III",
-     "S",
-     "DC",
-     "1958-06-12",
-     "1963-05-15"
-    ]
-   ],
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -432903,7 +431085,6 @@
    "id_camera": "13100",
    "nascita_camera": "1905-07-29",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
-   "fonte_morte": "Camera dei deputati",
    "anagrafe_camera": "13100",
    "genere": "m",
    "studi": "Laurea in lettere e filosofia; insegnante",
@@ -432976,6 +431157,9 @@
      true
     ]
    ],
+   "luoghi": {
+    "nascita": "Brugherio"
+   },
    "stato": "deceduto",
    "non_eletto": false,
    "hall_of_fame": false
@@ -434748,7 +432932,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Perugia"
+    "nascita": "Perugia",
+    "morte": "Perugia"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -435000,71 +433185,6 @@
    "luoghi": {
     "nascita": "Teramo",
     "morte": "Teramo"
-   },
-   "stato": "deceduto",
-   "non_eletto": false,
-   "hall_of_fame": false
-  },
-  {
-   "qid": "Q108542993",
-   "nome": "Vinicio Ziino",
-   "nascita": "1900-08-21",
-   "prec_nascita": "giorno",
-   "morte": "1986-06-19",
-   "prec_morte": "giorno",
-   "foto": "http://commons.wikimedia.org/wiki/Special:FilePath/Vinicio%20Ziino%20I.jpg",
-   "wikipedia": "https://it.wikipedia.org/wiki/Vinicio_Ziino",
-   "mandati": [
-    "I"
-   ],
-   "cariche": [],
-   "partiti": [],
-   "chiave_senato": "vinicio ziino",
-   "dal_senato": true,
-   "gruppo_eletto": "DC",
-   "anagrafe_camera": "300676",
-   "genere": "m",
-   "consulta": 1,
-   "incarichi_governo": [
-    {
-     "carica": "Sottosegretario di Stato all'Industria e Commercio",
-     "da": "1950-01-31",
-     "a": "1951-07-26",
-     "governo": "De Gasperi VI"
-    }
-   ],
-   "elezioni": {
-    "I": [
-     "S",
-     "Sicilia"
-    ]
-   },
-   "scheda_senato": "1:7026",
-   "gruppi": [
-    [
-     "I",
-     "S",
-     "DC",
-     "1948-05-08",
-     "1950-12-31"
-    ],
-    [
-     "I",
-     "S",
-     "DC",
-     "1951-01-01",
-     "1952-12-31"
-    ],
-    [
-     "I",
-     "S",
-     "DC",
-     "1953-01-01",
-     "1953-06-24"
-    ]
-   ],
-   "luoghi": {
-    "nascita": "Messina"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -442667,7 +440787,6 @@
    "partiti": [
     "Democrazia Cristiana"
    ],
-   "chiave_senato": "pugliese vittorio",
    "id_camera": "19720",
    "nascita_camera": "1905-01-26",
    "gruppo_eletto": "DEMOCRATICO CRISTIANO",
@@ -443325,8 +441444,8 @@
    ],
    "treccani": "vittorio-valletta",
    "luoghi": {
-    "morte": "Pietrasanta",
-    "nascita": "Sampierdarena"
+    "nascita": "Sampierdarena",
+    "morte": "Pietrasanta"
    },
    "stato": "deceduto",
    "non_eletto": false,
@@ -443353,7 +441472,6 @@
     "Partito Comunista Italiano",
     "Partito Comunista del Territorio Libero di Trieste"
    ],
-   "chiave_senato": "vidali vittorio",
    "id_camera": "20320",
    "nascita_camera": "1900-09-27",
    "gruppo_eletto": "COMUNISTA",
@@ -443832,8 +441950,8 @@
     ]
    ],
    "luoghi": {
-    "nascita": "Milano",
-    "morte": "Briosco"
+    "morte": "Briosco",
+    "nascita": "Crescenzago"
    },
    "stato": "deceduto",
    "non_eletto": false,
